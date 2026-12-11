@@ -1,0 +1,9 @@
+---
+// Site photo drawn as violet linework; hover shows the photograph.
+const { src, alt, ratio = '4/3' } = Astro.props;
+---
+<div class="linework" data-linework style={`aspect-ratio:${ratio}`}>
+  <img src={src} alt={alt} loading="lazy" decoding="async" />
+  <canvas aria-hidden="true"></canvas>
+  <span class="hint mono" aria-hidden="true">Hover for the photo</span>
+</div>

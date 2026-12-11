@@ -1,0 +1,27 @@
+title: Sandra Okpara's Blog
+discipline: technology
+order: 5
+featured: false
+archived: true
+org: Client project
+dates: '2023'
+involvement: Built
+summary: A personal blog on a headless CMS.
+facts: []
+context: []
+role: []
+process: []
+outcomes: []
+observed: []
+media: []
+stack:
+- Next.js
+- NextAuth
+- Hygraph
+- Sass
+- Tailwind CSS
+links:
+- label: Live site
+  url: https://sandraokpara.com
+cover: ''
+note: ''

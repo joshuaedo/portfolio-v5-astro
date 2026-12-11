@@ -1,0 +1,40 @@
+title: Laboratory and Library Block, Knowledge Fountain School
+discipline: engineering
+order: 6
+featured: true
+archived: false
+org: Knowledge Fountain School
+dates: Jan 2026 – Mar 2026
+involvement: Site Inspector (part-time); preliminary architectural sketch
+summary: A two-storey block on waterlogged ground. Work has been paused since March 2026.
+facts:
+- label: Building
+  value: 'Two storeys: science lab below, library above'
+- label: Footprint
+  value: About 10.48 m × 9.4 m
+- label: Crew
+  value: About 12
+- label: Status
+  value: Paused since March 2026
+context:
+- The ground was waterlogged, so we had to dig deeper before the foundations could go in, and rising material prices meant building it in phases.
+role:
+- Drew the preliminary architectural sketch.
+- Helped plan the foundations.
+- Followed the excavation, reinforcement, concrete and blockwork.
+- Took measurements, worked out material requirements and tracked spending.
+process: []
+outcomes:
+- The ground floor is under way. The upper floor and roof are still to come.
+observed: []
+media:
+- src: /images/work/footprintB.svg
+  alt: Footprint and floor stacking diagram
+  caption: The footprint and how the two floors stack.
+  wide: true
+stack: []
+links:
+- label: Knowledge Fountain School
+  url: https://knowledgefountain.vercel.app/
+cover: ''
+note: ''

@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import Stats from './Stats.astro';
+import WorkRows from './WorkRows.astro';
+import Arrow from './Arrow.astro';
+import Rhythm from './Rhythm.astro';
+import SurveyPhoto from './SurveyPhoto.astro';
+import { page, projects, DISCIPLINES } from '../lib/content';
+import type { Discipline } from '../lib/content';
+const { k } = Astro.props as { k: Discipline };
+const name = { finance: 'finance', engineering: 'engineering', technology: 'technology' }[k];
+const d = page(name);
+const work = projects(k);
+const featured = work.filter((p) => p.featured);
+const more = work.filter((p) => !p.featured);
+const idx = DISCIPLINES.findIndex((x) => x.key === k);
+const next = DISCIPLINES[(idx + 1) % DISCIPLINES.length];
+const big = k === 'finance';
+---
+<Base title={d.title} description={d.seoDescription}>
+  <section class="page-head">
+    <div class="wrap">
+      <span class="mono mono-acc">{d.number}</span>
+      <h1 class="h1" data-split>{d.title}</h1>
+      <p class="lead" data-reveal>{d.lead}</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="pillar-body">
+      <div class="text body-lg">{d.intro.map((t: string) => <p data-reveal>{t}</p>)}</div>
+    </div>
+    {d.rhythm?.length > 0 && <div style="margin-top:clamp(3rem,6vw,5rem)"><p class="mono" style="margin-bottom:1.2rem">How it runs</p><Rhythm items={d.rhythm} /></div>}
+    {!d.rhythm?.length && d.stats?.length > 0 && <div style="margin-top:clamp(3rem,6vw,5rem)"><Stats items={d.stats} cols={Math.min(d.stats.length, big ? 3 : 4)} /></div>}
+    {k === 'engineering' && (
+      <div class="survey-strip" style="margin-top:clamp(3rem,6vw,5rem)">
+        <figure data-reveal><SurveyPhoto src="/images/work/siwes_terminal.webp" alt="The new international terminal under construction" ratio="3/4" label="Terminal, 2023" /></figure>
+        <figure data-reveal data-delay="0.08"><SurveyPhoto src="/images/work/siwes_cubes.webp" alt="Concrete cubes for compressive strength testing" ratio="3/4" label="Cube tests" /></figure>
+        <figure data-reveal data-delay="0.16"><SurveyPhoto src="/images/work/borrow_pit.webp" alt="Borrow pit at Ibiaku Obio Ndobo" ratio="3/4" label="Borrow pit" /></figure>
+      </div>
+    )}
+  </section>
+
+  {featured.length > 0 && (
+    <section class="section wrap" aria-labelledby="cs">
+      <p class="mono" id="cs" style="margin-bottom:1.2rem">{big ? 'Case studies' : 'Selected work'}</p>
+      <WorkRows items={featured} />
+      {more.length > 0 && (<><p class="mono" style="margin:3rem 0 1.2rem">Also</p><WorkRows items={more} compact /></>)}
+    </section>
+  )}
+
+  <section class="section wrap" aria-labelledby="caps">
+    <p class="mono" id="caps" style="margin-bottom:1.2rem">What I do</p>
+    <div class:list={['caps', { three: d.capabilities.length > 4 }]}>
+      {d.capabilities.map((c: any) => <div class="cap" data-reveal><h3>{c.heading}</h3><p>{c.body}</p></div>)}
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="exp">
+    <p class="mono" id="exp" style="margin-bottom:1.2rem">Experience</p>
+    {d.experience.map((e: any) => (
+      <article class="exp" data-reveal>
+        <div class="d">{e.dates.split('; ').map((x: string) => <div>{x}</div>)}</div>
+        <div class="c">
+          <h2 class="r">{e.role}</h2>
+          <p class="o">{e.org}</p>
+          {e.summary && <p class="muted">{e.summary}</p>}
+          <ul>{e.points.map((pt: string) => <li>{pt}</li>)}</ul>
+        </div>
+      </article>
+    ))}
+  </section>
+
+  <section class="section wrap" aria-labelledby="skills">
+    <p class="mono" id="skills" style="margin-bottom:1.2rem">Skills and tools</p>
+    <ul class="chips" data-reveal>{d.skills.map((x: string) => <li>{x}</li>)}</ul>
+    <div class="pager" style="grid-template-columns:1fr">
+      <a href={next.href}><span class="mono">Next · {next.number}</span><div class="t">{next.title} <Arrow class="icon-sm" /></div></a>
+    </div>
+  </section>
+</Base>

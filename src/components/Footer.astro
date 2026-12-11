@@ -1,0 +1,45 @@
+---
+import { page, DISCIPLINES, projects } from '../lib/content';
+import Arrow from './Arrow.astro';
+const s = page('settings');
+const year = new Date().getFullYear();
+const featured = projects().filter((p) => p.featured);
+---
+<footer class="ftr">
+  <div class="wrap">
+    <div class="top">
+      <div class="col wide">
+        <h2><a href="/work-with-me" class="text-link">Work with me</a></h2>
+        <p class="email-line" style="margin:0 0 1rem"><a href={`mailto:${s.email}`} class="text-link">{s.email}</a></p>
+        <p class="muted" style="margin:0">Press <span class="kbd">E</span> anywhere to copy it.</p>
+      </div>
+      <div class="col">
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="/">Home</a></li>
+          {DISCIPLINES.map((d) => <li><a href={d.href}>{d.title}</a></li>)}
+          <li><a href="/about">About</a></li>
+          <li><a href="/work-with-me">Work with me</a></li>
+          <li><a href="/archive">Archive</a></li>
+          <li><a href="/site-index">Index of everything</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h2>Case studies</h2>
+        <ul>{featured.slice(0, 7).map((p) => <li><a href={`/work/${p.slug}`}>{p.title}</a></li>)}<li><a href="/work">All work</a></li></ul>
+      </div>
+      <div class="col">
+        <h2>Elsewhere</h2>
+        <ul>
+          {s.socials.map((l: any) => <li><a href={l.url} rel="me noopener" target="_blank">{l.label} ↗</a></li>)}
+          {s.strava && <li><a href={s.strava} rel="me noopener" target="_blank">Strava ↗</a></li>}
+        </ul>
+      </div>
+    </div>
+    <div class="giant" aria-hidden="true"><span class="wordmark"><span class="gj"></span><span class="dot" data-magnetic>.</span></span></div>
+    <div class="bottom mono">
+      <span>© {year} {s.name}</span>
+      <span class="yr"><a href={s.birthdayUrl} target="_blank" rel="noopener">{s.birthdayLabel} <Arrow class="icon-sm" /></a><span class="sr"> (opens a separate personal site)</span>&nbsp;<span>· {s.birthdayNote}</span></span>
+    </div>
+  </div>
+</footer>

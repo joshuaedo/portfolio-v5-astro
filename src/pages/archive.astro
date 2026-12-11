@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Arrow from '../components/Arrow.astro';
+import { page } from '../lib/content';
+const a = page('archive');
+---
+<Base title="Archive" description="Older work and earlier versions of Joshua Edo's website.">
+  <section class="page-head"><div class="wrap">
+    <span class="mono mono-acc">Archive</span>
+    <h1 class="h1" data-split>Archive</h1>
+    <p class="lead" data-reveal>{a.intro}</p>
+  </div></section>
+  <section class="wrap" style="margin-bottom:clamp(5rem,9vw,8rem)">
+    <ul class="arch">
+      {a.items.map((it: any) => (
+        <li>{it.url ? (
+          <a href={it.url} target="_blank" rel="noopener">
+            <span class="mono">{it.year}</span><span class="t">{it.title}</span><span class="n muted">{it.note}</span><Arrow class="icon-md" />
+          </a>
+        ) : (
+          <div class="off"><span class="mono">{it.year}</span><span class="t">{it.title}</span><span class="n muted">{it.note}</span><span class="mono">Offline</span></div>
+        )}</li>
+      ))}
+    </ul>
+  </section>
+</Base>

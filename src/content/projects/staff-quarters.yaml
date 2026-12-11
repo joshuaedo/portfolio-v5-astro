@@ -1,0 +1,39 @@
+title: Staff Quarters, Knowledge Fountain School
+discipline: engineering
+order: 5
+featured: true
+archived: false
+org: Knowledge Fountain School
+dates: Sep 2024 – Jan 2025
+involvement: Site Inspector (part-time)
+summary: A two-room bungalow, inspected from excavation to finishes. Teachers live in it now.
+facts:
+- label: Building
+  value: Single-storey staff quarters, two rooms, each with a kitchen and toilet
+- label: Footprint
+  value: About 17.4 m × 4.46 m
+- label: Crew
+  value: About six
+- label: Status
+  value: Finished January 2025
+context:
+- The school built staff quarters as a single-storey bungalow. I inspected the work at each key stage.
+role:
+- Inspected the foundation excavation, reinforcement and formwork, concrete, blockwork and lintels, roofing and finishes.
+- Took measurements and checked dimensions.
+- Kept track of labour, materials and progress, and flagged defects with fixes.
+process: []
+outcomes:
+- Finished in January 2025 and in use as staff housing.
+observed: []
+media:
+- src: /images/work/footprintA.svg
+  alt: Footprint diagram
+  caption: The footprint, from the measurements I took.
+  wide: true
+stack: []
+links:
+- label: Knowledge Fountain School
+  url: https://knowledgefountain.vercel.app/
+cover: ''
+note: ''

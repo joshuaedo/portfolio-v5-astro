@@ -1,0 +1,23 @@
+kicker: Work with me
+title: Work with me.
+intro: I'm open to full-time roles in finance and operations, contract work, software projects and collaborations. Pick whichever way is easiest.
+emailTitle: Send me an email
+emailText: Best for a quick question, an intro or anything that doesn't fit the form.
+formTitle: Tell me about a project
+formText: A short form for contracts, freelance work, software builds and collaborations. Takes about three minutes.
+formUrl: ''
+formLabel: Start a project enquiry
+resumeTitle: My resume
+resumeText: Hiring for a role? Here's the two-page version. I update it once a year.
+updated: December 2026
+downloads:
+- label: Resume VX
+  note: Dark, for reading on screen
+  file: Joshua_Edo_Resume_VX.pdf
+- label: Resume VX, print edition
+  note: Light, for printing
+  file: Joshua_Edo_Resume_VX_Print.pdf
+previews:
+- vx-page-1.webp
+- vx-page-2.webp
+seoDescription: 'Work with Joshua Edo: full-time finance and operations roles, contracts, software projects and collaborations. Email, project enquiry form and resume.'

@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import { page, projects, DISCIPLINES } from '../lib/content';
+const s = page('settings');
+const a = page('archive');
+const all = projects();
+---
+<Base title="Index" description="Every page on joshuaedo.com, in one list.">
+  <section class="page-head"><div class="wrap">
+    <span class="mono mono-acc">Index</span>
+    <h1 class="h1" data-split>Everything, in one place.</h1>
+  </div></section>
+  <section class="wrap idx-page" style="margin-bottom:clamp(5rem,9vw,8rem)">
+    <div class="idx-col" data-reveal>
+      <h2 class="mono">Pages</h2>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/wrapped">2026, wrapped</a></li>
+        <li><a href="/work-with-me">Work with me</a></li>
+        <li><a href="/work">All work</a></li>
+        <li><a href="/archive">Archive</a></li>
+      </ul>
+    </div>
+    {DISCIPLINES.map((d) => (
+      <div class="idx-col" data-reveal>
+        <h2 class="mono">{d.number} · <a href={d.href}>{d.title}</a></h2>
+        <ul>{all.filter((p) => p.discipline === d.key).map((p) => <li><a href={`/work/${p.slug}`}>{p.title}</a></li>)}</ul>
+      </div>
+    ))}
+    <div class="idx-col" data-reveal>
+      <h2 class="mono">From the archive</h2>
+      <ul>{a.items.map((it: any) => <li>{it.url ? <a href={it.url} target="_blank" rel="noopener">{it.title} ↗</a> : <span class="muted">{it.title}</span>}</li>)}</ul>
+    </div>
+    <div class="idx-col" data-reveal>
+      <h2 class="mono">Elsewhere</h2>
+      <ul>
+        {s.socials.map((l: any) => <li><a href={l.url} target="_blank" rel="me noopener">{l.label} ↗</a></li>)}
+        {s.strava && <li><a href={s.strava} target="_blank" rel="me noopener">Strava ↗</a></li>}
+        <li><a href={s.birthdayUrl} target="_blank" rel="noopener">{s.birthdayLabel} ↗</a></li>
+      </ul>
+    </div>
+  </section>
+</Base>

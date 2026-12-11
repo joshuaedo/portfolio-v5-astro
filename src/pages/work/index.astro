@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import WorkRows from '../../components/WorkRows.astro';
+import { projects, DISCIPLINES } from '../../lib/content';
+---
+<Base title="All work" description="Every case study by Joshua Edo, in order: finance and operations, civil engineering, technology.">
+  <section class="page-head"><div class="wrap">
+    <span class="mono mono-acc">Index</span>
+    <h1 class="h1" data-split>All work</h1>
+    <p class="lead" data-reveal>Finance and operations first, then civil engineering, then technology.</p>
+  </div></section>
+  {DISCIPLINES.map((d) => (
+    <section class="wrap" style="margin-bottom:clamp(4rem,8vw,7rem)">
+      <p class="mono" style="margin-bottom:1.2rem"><span class="mono-acc">{d.number}</span> · <a class="text-link" href={d.href}>{d.title}</a></p>
+      <WorkRows items={projects(d.key)} />
+    </section>
+  ))}
+  <section class="wrap" style="margin-bottom:6rem"><p class="muted">Older experiments live in the <a class="text-link" href="/archive">archive</a>.</p></section>
+</Base>

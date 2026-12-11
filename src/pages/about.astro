@@ -1,0 +1,86 @@
+---
+import Base from '../layouts/Base.astro';
+import Arrow from '../components/Arrow.astro';
+import { page, DISCIPLINES } from '../lib/content';
+const a = page('about');
+const entries = (list: any[] = []) => list.filter((x) => x && (x.title || x.org));
+const num = (href: string) => DISCIPLINES.find((d) => d.href === href)?.number || '';
+---
+<Base title="About" description={a.seoDescription}>
+  <section class="page-head"><div class="wrap">
+    <span class="mono mono-acc">{a.kicker}</span>
+    <h1 class="h1" data-split>{a.headline}</h1>
+    <div class="about-intro body-lg">{a.intro.map((t: string, i: number) => <p data-reveal data-delay={i * 0.06} class={i === 0 ? 'lead' : ''}>{t}</p>)}</div>
+  </div></section>
+
+  <section class="wrap" aria-label="What I do">
+    <ul class="rows about-pillars">
+      {a.pillars.map((p: any) => (
+        <li class="row" data-reveal><a href={p.href} data-cursor-label="View">
+          <span class="i">{num(p.href)}</span><span class="ti">{p.title}</span><span class="su">{p.line}</span><Arrow class="ar" />
+        </a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section wrap formal" aria-labelledby="formal-title">
+    <h2 id="formal-title" class="h2" data-split>The details</h2>
+
+    {entries(a.education).length > 0 && (
+      <div class="cs-sec" data-reveal><h3 class="f-h">Education</h3><div>
+        {entries(a.education).map((e: any) => (
+          <article class="f-entry">
+            <div class="f-top"><span class="f-t">{e.title}</span><span class="mono">{e.dates}</span></div>
+            <p class="muted f-o">{e.org}</p>
+            {e.points?.length > 0 && <ul class="bul">{e.points.map((p: string) => <li>{p}</li>)}</ul>}
+          </article>
+        ))}
+      </div></div>
+    )}
+
+    {a.service?.title && (
+      <div class="cs-sec" data-reveal><h3 class="f-h">National service</h3><div>
+        <article class="f-entry">
+          <div class="f-top"><span class="f-t">{a.service.title}</span><span class="mono">{a.service.dates}</span></div>
+          <p class="muted f-o">{a.service.org}</p>
+          {a.service.points?.length > 0 && <ul class="bul">{a.service.points.map((p: string) => <li>{p}</li>)}</ul>}
+        </article>
+      </div></div>
+    )}
+
+    {entries(a.training).length > 0 && (
+      <div class="cs-sec" data-reveal><h3 class="f-h">Training</h3><div>
+        <ul class="f-list">{entries(a.training).map((e: any) => <li><span class="f-t">{e.title}</span><span class="muted">{e.org}</span><span class="mono">{e.dates}</span></li>)}</ul>
+      </div></div>
+    )}
+
+    {entries(a.activities).length > 0 && (
+      <div class="cs-sec" data-reveal><h3 class="f-h">Activities</h3><div>
+        <ul class="f-list">{entries(a.activities).map((e: any) => <li><span class="f-t">{e.title}</span><span class="muted">{e.org}</span><span class="mono">{e.dates}</span></li>)}</ul>
+      </div></div>
+    )}
+
+    {a.skills?.length > 0 && (
+      <div class="cs-sec" data-reveal><h3 class="f-h">Skills</h3><div class="f-grid">
+        {a.skills.map((t: any) => <div><span class="mono">{t.group}</span><p>{t.items}</p></div>)}
+      </div></div>
+    )}
+
+    {a.tools?.length > 0 && (
+      <div class="cs-sec" data-reveal><h3 class="f-h">Tools</h3><div class="f-grid">
+        {a.tools.map((t: any) => <div><span class="mono">{t.group}</span><ul class="chips">{t.items.split(/,\s*/).map((x: string) => <li>{x}</li>)}</ul></div>)}
+      </div></div>
+    )}
+
+    {a.languages?.length > 0 && (
+      <div class="cs-sec" data-reveal><h3 class="f-h">Languages</h3><div>
+        <ul class="f-list">{a.languages.map((l: any) => <li><span class="f-t">{l.name}</span><span class="muted">{l.level}</span><span></span></li>)}</ul>
+      </div></div>
+    )}
+    <div style="height:clamp(3rem,6vw,5rem)"></div>
+  </section>
+
+  <section class="wrap wrapped-door" aria-label="Personal">
+    <p class="muted">{a.wrappedLine} <a class="text-link" href="/wrapped">{a.wrappedLabel} →</a></p>
+  </section>
+</Base>

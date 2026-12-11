@@ -1,0 +1,40 @@
+title: Cakkie Admin and Telegram Mini App
+discipline: technology
+order: 3
+featured: true
+archived: false
+org: Cakkie Foods Ltd.
+dates: Jan 2024 – Aug 2024
+involvement: Front-End Web Developer, on a team
+summary: 'Team work: the admin app 200+ people log in to, a Telegram Mini App, and analytics shared across three apps.'
+facts:
+- label: Users
+  value: 200+ with role-based access
+- label: Apps
+  value: Admin web app, Telegram Mini App
+- label: Analytics
+  value: Real-time, across three apps
+context:
+- Cakkie is a marketplace for home bakers. I was on the front end, working with the back-end and product people on the tools the business ran on.
+role:
+- 'Built the Cakkie admin web app with role-based access: users, merchants, shops, contracts, orders, transactions and currencies.'
+- Built the Cakkie Telegram Mini App.
+- Connected real-time analytics across three apps.
+process: []
+outcomes: []
+observed: []
+media:
+- src: /images/work/tech/cakkie-dashboard.webp
+  alt: Cakkie admin dashboard overview
+  caption: The admin overview.
+  wide: true
+stack:
+- TypeScript
+- Next.js
+- React Query
+- Zod
+- Recharts
+- Tailwind CSS
+links: []
+cover: /images/work/tech/cakkie-dashboard.webp
+note: ''

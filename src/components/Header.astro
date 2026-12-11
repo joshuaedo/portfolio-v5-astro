@@ -1,0 +1,38 @@
+---
+import { DISCIPLINES } from '../lib/content';
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const links = [
+  ...DISCIPLINES.map((d) => ({ href: d.href, label: d.title, n: d.number })),
+  { href: '/about', label: 'About', n: '' },
+];
+const extra = [
+  { href: '/work-with-me', label: 'Work with me' },
+  { href: '/work', label: 'All work' },
+  { href: '/archive', label: 'Archive' },
+  { href: '/site-index', label: 'Index' },
+];
+const current = (href: string) => (path === href || path.startsWith(href + '/') ? 'page' : undefined);
+---
+<header class="hdr" data-hdr transition:persist="hdr">
+  <div class="wrap">
+    <a href="/" class="brand" aria-label="Josh. Joshua Edo, home"><span class="wordmark">Josh<span class="dot">.</span></span></a>
+    <nav class="nav" aria-label="Main">
+      {links.map((l) => <a href={l.href} aria-current={current(l.href)}>{l.n && <span class="n">{l.n}</span>}{l.label}</a>)}
+      <a href="/work-with-me" class="pill" aria-current={current('/work-with-me')} data-magnetic>Work with me</a>
+    </nav>
+    <button class="menu-btn" data-menu-btn aria-expanded="false" aria-controls="overlay"><span data-menu-label>Menu</span><span class="bars" aria-hidden="true"></span></button>
+  </div>
+</header>
+<div class="overlay" id="overlay" data-overlay aria-hidden="true">
+  <div class="wrap">
+    <nav aria-label="Menu">
+      <ol>
+        {links.map((l) => <li><a href={l.href} tabindex="-1">{l.n ? <span class="n">{l.n}</span> : <span class="n">··</span>}{l.label}</a></li>)}
+      </ol>
+      <ul class="ov-extra">
+        {extra.map((l) => <li><a href={l.href} tabindex="-1">{l.label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="meta mono"><span>joshua.edo01@gmail.com</span><span>·</span><span>Press E to copy it</span></div>
+  </div>
+</div>

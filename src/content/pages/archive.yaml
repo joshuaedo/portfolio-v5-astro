@@ -1,0 +1,86 @@
+intro: Older projects and earlier versions of this site.
+items:
+- title: Portfolio V4
+  year: '2024'
+  note: The last version of this site, built with Vite and React.
+  url: https://v4.joshuaedo.com
+- title: Sandra Okpara's Blog
+  year: '2023'
+  note: A personal blog on a headless CMS, built for a client. Offline for now.
+  url: ''
+- title: Zuri Portfolio (HNGx)
+  year: '2023'
+  note: Team build during the HNG Internship. I worked on the API integrations and reviewed code.
+  url: https://zuriportfolio.vercel.app
+- title: Portfolio V3
+  year: '2023'
+  note: My third portfolio, from when I moved from Create React App to Next.js.
+  url: https://v3.joshuaedo.com/projects
+- title: Blog
+  year: '2023'
+  note: Built to learn GraphQL and a headless CMS. The articles are AI-generated filler.
+  url: https://blog.joshuaedo.com/
+- title: Galleria
+  year: '2023'
+  note: A drag-and-drop image gallery, my take on an HNGx task.
+  url: https://galleria.joshuaedo.com
+- title: Spotify
+  year: '2023'
+  note: A copy of the Spotify web player that can control playback on your other devices.
+  url: https://joshuaedo-spotify.vercel.app/
+- title: Prime
+  year: '2023'
+  note: Practice e-commerce app with sign-in and Stripe checkout.
+  url: https://joshuaedo-prime.vercel.app/
+- title: Google
+  year: '2023'
+  note: Google Search, rebuilt on the Google API.
+  url: https://joshuaedo-google.vercel.app/
+- title: Apple
+  year: '2023'
+  note: A copy of Apple's Vision Pro launch page.
+  url: https://joshuaedo-apple.vercel.app/
+- title: Netflix
+  year: '2023'
+  note: Movie trailers with Firebase sign-in.
+  url: https://youtu.be/krHx-I6npkM
+- title: jQuerius
+  year: '2023'
+  note: A Telegram bot I made while learning Express.
+  url: https://t.me/joshuaedo_bot
+- title: Style Your Div
+  year: '2023'
+  note: A small playground for editing CSS on the page.
+  url: https://style-your-div.vercel.app/
+- title: Business Card
+  year: '2023'
+  note: A demo card I built to learn code splitting in React.
+  url: https://card.joshuaedo.com/
+- title: Ryter
+  year: '2022'
+  note: Five small writing tools in one, from notes to speech-to-text.
+  url: https://ryter.vercel.app/
+- title: Arese Sylvester
+  year: '2022'
+  note: A personal site for a Nigerian journalist.
+  url: https://www.aresesylvester.com/
+- title: Cleander
+  year: '2022'
+  note: Landing page for a made-up cleaning company.
+  url: https://cleander.vercel.app/
+- title: Drum Kit
+  year: '2022'
+  note: Click or type to play drums.
+  url: https://joshuaedo-drum.vercel.app/
+- title: Dice Game
+  year: '2022'
+  note: Two players, two dice.
+  url: https://joshuaedo-dice.vercel.app/
+- title: Portfolio V2
+  year: '2022'
+  note: My second portfolio.
+  url: https://v2.joshuaedo.com/
+- title: Portfolio V1
+  year: '2022'
+  note: My first portfolio.
+  url: https://v1.joshuaedo.com/

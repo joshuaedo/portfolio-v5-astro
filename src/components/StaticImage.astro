@@ -1,0 +1,8 @@
+---
+// Violet dot static over a picture. Hover dissolves it into the real image (scroll into view on phones).
+const { src, alt, ratio = '16/10' } = Astro.props;
+---
+<div class="static-img" data-static style={`aspect-ratio:${ratio}`}>
+  <img src={src} alt={alt} loading="lazy" decoding="async" />
+  <canvas aria-hidden="true"></canvas>
+</div>

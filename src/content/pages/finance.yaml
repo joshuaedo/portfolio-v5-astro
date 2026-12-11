@@ -1,0 +1,62 @@
+number: '01'
+title: Finance & Operations
+lead: Reconciliation, settlements and the checks that keep them honest.
+intro:
+- From February 2025 to July 2026 I ran Chappler, a marketplace operations business, on contract for a single client. At its busiest it handled about 2,000 transactions a day through more than 400 partners and six managers.
+- My job was making sure every payment could be traced. If the numbers didn't match at the end of the day, I worked out where it went wrong and changed the process so it wouldn't happen the same way again.
+stats: []
+rhythm:
+- when: Every day
+  what: 'I matched money out against what came back: orders fulfilled, refunds, balances and expenses. If the gap went over 0.5%, I traced it before any payout went out.'
+- when: Before every payout
+  what: I wrote a settlement report first.
+- when: With the managers
+  what: I went through each manager's records daily. When money was short, I traced it to a person and a step, then added a check for it.
+capabilities:
+- heading: Daily reconciliation
+  body: Money out, orders fulfilled, refunds, balances and expenses, matched every day and kept within 0.5% of the day's value.
+- heading: Partner settlements
+  body: A settlement report before every payout, so nobody was paid on a balance I hadn't checked.
+- heading: Financial controls
+  body: Every shortfall traced back to a manager, and closed with a new check.
+- heading: Working capital
+  body: Daily float to partners, recovering money from failed orders, and adjusting payouts when the exchange rate moved.
+- heading: Reporting
+  body: Daily management reports for the client, and settlement reports for every payout.
+- heading: Team leadership
+  body: Six managers, each looking after 30 to 100+ partners. I reviewed their records every day.
+- heading: Operational systems
+  body: The partner database, data-collection forms, task tracking, payment records and reconciliation templates, built in Notion, Excel and Google Sheets.
+- heading: Continuity and compliance
+  body: Stayed open through a three-day Notion outage, and answered bank compliance queries with our transaction records.
+experience:
+- role: Founder & Operations Lead
+  org: Chappler
+  dates: Feb 2025 – Jul 2026
+  summary: Marketplace operations, transaction management and partner settlements, on contract for one client.
+  points:
+  - Grew the partner network from 4 to more than 400 in about three months with a referral incentive. About 95% of partners came in through someone already in the network.
+  - Processed up to 2,000 transactions a day.
+  - Reconciled money out, orders fulfilled, refunds, outstanding balances and expenses every day, and kept the variance within 0.5% of the day's value.
+  - Led up to six managers. I reviewed their records daily, traced shortfalls and added checks so they didn't repeat.
+  - Wrote a settlement report before every payout, and daily management reports for the client.
+  - Protected margins through sharp exchange-rate swings by renegotiating partner terms and adjusting payouts, and advised the client on pricing.
+  - Kept things running through a three-day Notion outage by moving data collection to Google Sheets in about an hour.
+  - Answered bank compliance queries with transaction records, which helped get frozen partner accounts restored.
+skills:
+- Daily reconciliation
+- Variance analysis
+- Financial controls
+- Partner settlements
+- Settlement and management reporting
+- Transaction management
+- Working-capital management
+- Vendor and partner management
+- Incentive design
+- Team leadership
+- Process design
+- Business continuity
+- Microsoft Excel
+- Google Sheets
+- Notion
+seoDescription: 'Joshua Edo''s finance and operations work at Chappler: daily reconciliation of up to 2,000 transactions, settlements with 400+ partners, financial controls and reporting.'

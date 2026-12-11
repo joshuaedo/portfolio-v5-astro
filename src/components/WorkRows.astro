@@ -1,0 +1,16 @@
+---
+import Arrow from './Arrow.astro';
+const { items = [], compact = false } = Astro.props;
+---
+<ul class:list={['rows', { compact }]}>
+  {items.map((p: any, i: number) => (
+    <li class="row" data-reveal>
+      <a href={`/work/${p.slug}`} data-cover={p.cover || undefined} data-cursor-label="View">
+        <span class="i">{String(i + 1).padStart(2, '0')}</span>
+        <span class="ti">{p.title}</span>
+        {compact ? <span class="su mono">{p.dates}</span> : <span class="su">{p.summary}<span class="meta">{p.involvement} · {p.dates}</span></span>}
+        <Arrow class="ar" />
+      </a>
+    </li>
+  ))}
+</ul>

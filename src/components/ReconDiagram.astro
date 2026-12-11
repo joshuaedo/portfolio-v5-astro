@@ -1,0 +1,29 @@
+---
+// Diagram of the daily reconciliation and settlement flow.
+const steps = [
+  ['Partner records', 'Daily entries through managers'],
+  ['Reconcile', 'Funds disbursed vs orders fulfilled, refunds, balances, expenses'],
+  ['Variance check', 'Within 0.5% of the day’s value?'],
+  ['Settlement report', 'Written before every payout'],
+  ['Payout', 'Only on a checked balance'],
+];
+const W = 1100, bw = 184, gap = (W - bw * 5) / 4, y = 70, bh = 120;
+---
+<svg viewBox={`0 0 ${W} 330`} role="img" aria-label="Daily flow: partner records, reconcile, variance check, settlement report, payout. Variances above tolerance go to tracing and a new control." data-draw>
+  {steps.map(([t, s], i) => {
+    const x = i * (bw + gap);
+    return (
+      <g>
+        <rect x={x + 0.5} y={y} width={bw - 1} height={bh} rx="6" fill="#0d0b13" stroke={i === 2 ? '#a78bfa' : '#2e2a3b'} stroke-width="1.2" />
+        <text x={x + 16} y={y + 30} font-family="IBM Plex Mono, monospace" font-size="12" fill="#a78bfa">{String(i + 1).padStart(2, '0')}</text>
+        <text x={x + 16} y={y + 60} font-family="Instrument Serif, serif" font-size="25" fill="#ece9f3">{t}</text>
+        <foreignObject x={x + 16} y={y + 70} width={bw - 28} height="48"><p xmlns="http://www.w3.org/1999/xhtml" style="margin:0;font:12.5px/1.35 'Instrument Sans',sans-serif;color:#938ea1">{s}</p></foreignObject>
+        {i < 4 && <path d={`M${x + bw + 6} ${y + bh / 2} H${x + bw + gap - 8}`} stroke="#a78bfa" stroke-width="1.2" fill="none" />}
+        {i < 4 && <path d={`M${x + bw + gap - 14} ${y + bh / 2 - 5} L${x + bw + gap - 8} ${y + bh / 2} L${x + bw + gap - 14} ${y + bh / 2 + 5}`} stroke="#a78bfa" stroke-width="1.2" fill="none" />}
+      </g>
+    );
+  })}
+  <path d={`M${2 * (bw + gap) + bw / 2} ${y + bh + 6} V${y + bh + 70} H${bw / 2} V${y + bh + 6}`} stroke="#5ec8c0" stroke-width="1.2" fill="none" stroke-dasharray="5 5" />
+  <text x={(2 * (bw + gap) + bw / 2 + bw / 2) / 2} y={y + bh + 92} text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5ec8c0">Above tolerance: trace to the manager and step, add a control, then reconcile again</text>
+  <text x="0" y="24" font-family="IBM Plex Mono, monospace" font-size="12" fill="#938ea1">A normal day</text>
+</svg>

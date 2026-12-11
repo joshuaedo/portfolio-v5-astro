@@ -1,0 +1,40 @@
+title: Knowledge Fountain School Website
+discipline: technology
+order: 4
+featured: true
+archived: false
+org: Knowledge Fountain School
+dates: '2024'
+involvement: Designed and built
+summary: A school site with a loading counter, a floating glass nav, a sound toggle and a video reel.
+facts:
+- label: For
+  value: Parents, new families and donors
+- label: Search
+  value: Top three on Google for its main keywords
+- label: Sections
+  value: About, core values, Triple A, tours, donations
+context:
+- This is the same school where I later inspected two buildings. The site had to feel warm to parents and serious to donors.
+role:
+- 'Designed and built the whole site: the preloader, glass navigation, sound toggle, reel, values, the Triple A programme, tours and donations.'
+- Set it up for search. It reached the top three results for its main keywords.
+process: []
+outcomes: []
+observed: []
+media:
+- src: /images/work/tech/knowledge-fountain.webp
+  alt: Knowledge Fountain School home page
+  caption: The home page.
+  wide: true
+stack:
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- GSAP
+links:
+- label: Live site
+  url: https://knowledgefountain.vercel.app/
+cover: /images/work/tech/knowledge-fountain.webp
+note: ''

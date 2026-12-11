@@ -1,0 +1,54 @@
+title: Intersection Study and Redesign Proposal
+discipline: engineering
+order: 3
+featured: true
+archived: false
+org: University of Uyo · CVE 326
+dates: Dec 2022 – Jan 2023
+involvement: Individual report and group project
+summary: A busy four-way junction in Uyo. We got an A+, and the supervisor singled out the slides.
+facts:
+- label: Course
+  value: Civil Engineering Drawing and Elements of Architecture
+- label: Grade
+  value: A+
+- label: Group
+  value: 12 people; Emem Williamson presented
+- label: My part
+  value: Counts, site survey, speaking script, slide design, report editing
+context:
+- The study looked at the junction where Oron Road meets Nsikak Eduok Avenue and Edet Akpan Avenue. Everyone wrote an individual report, and Group 1 also produced layout drawings and a presentation.
+role:
+- 'Wrote an individual report: about 3,600 vehicles and 2,500 pedestrians an hour, 13 recorded crashes between 2017 and 2019, and a recommended Diverging Diamond Interchange with safety upgrades.'
+- Did traffic counts and the group's site survey.
+- Wrote the script our speaker presented.
+- Designed the 30-slide presentation and edited the group report.
+process: []
+outcomes:
+- Graded A+.
+- The supervisor said the slides were the best he'd seen in his years at the university.
+observed: []
+media:
+- src: /images/work/trafficE.svg
+  alt: Charts of vehicle classes and crashes per year
+  caption: Traffic mix and crashes per year, from my report.
+  wide: true
+- src: /images/work/slide11.webp
+  alt: Presentation slide titled Overview
+  caption: From the presentation I designed.
+  wide: false
+- src: /images/work/slide25.webp
+  alt: Presentation slide about construction of islands
+  caption: Another slide from the deck.
+  wide: false
+- src: /images/work/group_c102.webp
+  alt: Proposed intersection layout drawing
+  caption: Drawing C1.02, by our group leader, Koffi Ubong Uwem.
+  wide: true
+stack:
+- Spreadsheets
+- Google Earth
+- Slide design
+links: []
+cover: ''
+note: ''

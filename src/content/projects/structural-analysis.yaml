@@ -1,0 +1,35 @@
+title: Structural Analysis, Checked
+discipline: engineering
+order: 4
+featured: true
+archived: false
+org: University of Uyo · CVE 416 and CVE 524
+dates: 400–500 level
+involvement: Coursework (individual)
+summary: Classical methods built in spreadsheets, then checked against exact solutions.
+facts:
+- label: Methods
+  value: Moment distribution, slope-deflection, residual moment factors, stiffness method
+- label: Check
+  value: Every support moment within 0.01 kN·m on two seven-span sheets
+context:
+- CVE 416 (Computer Applications in Civil Engineering) and CVE 524 had us solve classical analysis in spreadsheets, so you can see the method and it recalculates when the loads change.
+role:
+- Built moment distribution and slope-deflection sheets for continuous beams.
+- Solved seven-span beams with the residual moment factor method under pattern loading.
+- Set up the direct stiffness method for trusses.
+process: []
+outcomes:
+- On two seven-span sheets, every maximum support moment matches an exact stiffness solution to 0.01 kN·m, and total reactions equal total load.
+- A four-span example balances. I found a small fixed-end error (1.2 kN·m) on a re-check and fixed it.
+observed: []
+media:
+- src: /images/work/beam524F.svg
+  alt: Seven-span beam with maximum support moments
+  caption: 'CVE 524: maximum support moments under pattern loading.'
+  wide: true
+stack:
+- Spreadsheets
+links: []
+cover: ''
+note: ''

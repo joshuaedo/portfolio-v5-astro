@@ -1,0 +1,11 @@
+---
+const { items = [], cols, small = false, delay = 0 } = Astro.props;
+---
+<div class:list={['stats', { small, c3: (cols ?? Math.min(items.length, 4)) === 3 && items.length > 3 }]} style={`--cols:${cols ?? Math.min(items.length, 4)}`}>
+  {items.map((s: any, i: number) => (
+    <div class="stat" data-reveal data-delay={String(delay + i * 0.08)}>
+      <div class="v num"><span data-count={s.value}>{s.value}</span></div>
+      <div class="l">{s.label}</div>
+    </div>
+  ))}
+</div>

@@ -1,0 +1,10 @@
+---
+// Site photo in violet duotone, uncovered square by square; hover shows colour and a crosshair with grid references.
+const { src, alt, ratio = '4/3', label = '' } = Astro.props;
+---
+<div class="survey" data-survey style={`aspect-ratio:${ratio}`}>
+  <img src={src} alt={alt} loading="lazy" decoding="async" />
+  <div class="cells" aria-hidden="true"></div>
+  <div class="xh" aria-hidden="true"><span class="h"></span><span class="v"></span><span class="c"></span></div>
+  {label && <span class="tagl mono" aria-hidden="true">{label}</span>}
+</div>

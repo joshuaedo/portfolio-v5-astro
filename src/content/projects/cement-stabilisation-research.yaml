@@ -1,0 +1,47 @@
+title: Cement Stabilisation of Lateritic Soil
+discipline: engineering
+order: 2
+featured: true
+archived: false
+org: University of Uyo
+dates: Jun – Aug 2024
+involvement: Individual research (final-year project)
+summary: How much cement does a weak lateritic soil need? Soaked CBR went from 8.29% to 36.07% between 0 and 10%.
+facts:
+- label: Supervisor
+  value: Dr. Essien Udo
+- label: Lab tests
+  value: 15–21 June 2024
+- label: Cement content
+  value: 0, 2, 4, 6, 8 and 10%
+- label: Site
+  value: Borrow pit at Ibiaku Obio Ndobo, Uruan LGA
+context:
+- Lateritic soil is everywhere in southern Nigeria, and it's used a lot as fill and subgrade, but plenty of it is weak in its natural state. I wanted to see how much Ordinary Portland Cement changes one of those soils.
+role:
+- Collected samples at different depths from the borrow pit.
+- Ran natural moisture content, specific gravity, sieve analysis, compaction, Atterberg limits and soaked CBR, with help from the lab technologists.
+- Repeated the Atterberg and soaked CBR tests at each cement content.
+- Worked through the data in spreadsheets, then wrote and defended the thesis.
+process: []
+outcomes:
+- 'Soaked CBR: 8.29, 12.84, 23.72, 30.00, 33.53 and 36.07% from 0 to 10% cement.'
+- Linear shrinkage dropped from 6.14% to 2.36%.
+- The subgrade class went from S4 to S6 (Federal Ministry of Works, 2013).
+- Even at 10% cement, the liquid limit and plasticity index were above the sub-base limits, so strength alone didn't make it suitable.
+observed: []
+media:
+- src: /images/work/cbrD.svg
+  alt: Chart of soaked CBR against cement content
+  caption: Soaked CBR at each cement content. The dashed line is the sub-base benchmark.
+  wide: true
+- src: /images/work/borrow_pit.webp
+  alt: Terrain of the borrow pit
+  caption: The borrow pit at Ibiaku Obio Ndobo.
+  wide: false
+stack:
+- Soil lab
+- Spreadsheets
+links: []
+cover: ''
+note: ''

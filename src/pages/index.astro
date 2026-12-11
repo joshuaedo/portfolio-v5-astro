@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import Stats from '../components/Stats.astro';
+import WorkRows from '../components/WorkRows.astro';
+import Arrow from '../components/Arrow.astro';
+import Rhythm from '../components/Rhythm.astro';
+import SurveyPhoto from '../components/SurveyPhoto.astro';
+import { page, projects } from '../lib/content';
+const h = page('home');
+const s = page('settings');
+const fin = page('finance');
+const eng = page('engineering');
+const tech = page('technology');
+const finWork = projects('finance');
+const engWork = projects('engineering');
+const techWork = projects('technology').filter((p) => p.featured);
+// headline: italicise the last word
+const words = h.headline.split(' ');
+const head = words.slice(0, -1).join(' ');
+const tail = words.slice(-1).join(' ');
+---
+<Base description={s.seoDescription}>
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas data-hero-canvas aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p class="kicker mono mono-acc" data-reveal>{h.kicker}</p>
+      <h1 id="hero-title" class="display" data-split>{head} <span class="it">{tail}</span></h1>
+      <p class="intro" data-reveal data-delay="0.15">{h.intro}</p>
+      <div class="hero-foot">
+        <div style="flex:1;min-width:min(100%,640px)"><Stats items={h.heroStats} cols={3} small delay={0.3} /></div>
+        <div class="scroll-cue mono" aria-hidden="true"><span class="l"></span>Scroll</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 · Finance & Operations: the largest section by design -->
+  <section class="section" aria-labelledby="fin-title">
+    <div class="wrap">
+      <div class="pillar-head">
+        <div class="idx"><span class="big-index">{fin.number}</span></div>
+        <div class="t"><h2 id="fin-title" class="h1" data-split>{h.financeTitle}</h2></div>
+      </div>
+      <div class="pillar-body">
+        <div class="text body-lg">{h.financeText.map((t: string) => <p data-reveal>{t}</p>)}</div>
+        <div class="aside" data-reveal><a href="/finance-operations" class="arrow-link" data-magnetic>Finance & Operations <Arrow /></a></div>
+      </div>
+      {fin.rhythm?.length > 0 && <div style="margin-top:clamp(3rem,6vw,5rem)"><Rhythm items={fin.rhythm} /></div>}
+      <div style="margin-top:clamp(3rem,6vw,5rem)">
+        <p class="mono" style="margin-bottom:1.2rem">Case studies</p>
+        <WorkRows items={finWork} />
+      </div>
+      <div class="caps three" style="margin-top:clamp(3rem,6vw,5rem)">
+        {fin.capabilities.slice(0, 6).map((c: any) => <div class="cap" data-reveal><h3>{c.heading}</h3><p>{c.body}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · Civil Engineering -->
+  <section class="section" aria-labelledby="eng-title">
+    <div class="wrap">
+      <div class="pillar-head">
+        <div class="idx"><span class="big-index">{eng.number}</span></div>
+        <div class="t"><h2 id="eng-title" class="h1" data-split>{h.engineeringTitle}</h2></div>
+      </div>
+      <div class="pillar-body">
+        <div class="text body-lg">{h.engineeringText.map((t: string) => <p data-reveal>{t}</p>)}</div>
+        <div class="aside" data-reveal><a href="/civil-engineering" class="arrow-link" data-magnetic>Civil Engineering <Arrow /></a></div>
+      </div>
+      <div class="survey-strip" style="margin-top:clamp(3rem,6vw,5rem)">
+        <figure data-reveal><SurveyPhoto src="/images/work/siwes_terminal.webp" alt="The new international terminal at Victor Attah International Airport under construction" ratio="3/4" label="Terminal, 2023" /></figure>
+        <figure data-reveal data-delay="0.08"><SurveyPhoto src="/images/work/siwes_cubes.webp" alt="Concrete cubes prepared for compressive strength testing" ratio="3/4" label="Cube tests, site lab" /></figure>
+        <figure data-reveal data-delay="0.16"><SurveyPhoto src="/images/work/borrow_pit.webp" alt="Borrow pit terrain at Ibiaku Obio Ndobo" ratio="3/4" label="Borrow pit, thesis" /></figure>
+      </div>
+      <div style="margin-top:clamp(3rem,6vw,5rem)"><WorkRows items={engWork} compact /></div>
+    </div>
+  </section>
+
+  <!-- 03 · Technology -->
+  <section class="section" aria-labelledby="tech-title">
+    <div class="wrap">
+      <div class="pillar-head">
+        <div class="idx"><span class="big-index">{tech.number}</span></div>
+        <div class="t"><h2 id="tech-title" class="h2" data-split>{h.technologyTitle}</h2></div>
+      </div>
+      <div class="pillar-body">
+        <div class="text body-lg">{h.technologyText.map((t: string) => <p data-reveal>{t}</p>)}</div>
+        <div class="aside" data-reveal><a href="/technology" class="arrow-link" data-magnetic>Technology <Arrow /></a></div>
+      </div>
+      <div style="margin-top:clamp(2.5rem,5vw,4rem)"><WorkRows items={techWork} compact /></div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="mono mono-acc">Contact</p>
+      <h2 id="contact-title" class="big" data-split>{h.contactTitle}</h2>
+      <p class="lead muted" data-reveal style="margin-top:1.6rem">{h.contactText}</p>
+      <a href={`mailto:${s.email}`} class="email-btn" data-copy-email data-magnetic data-reveal>{s.email}<span class="st">Click to copy</span></a>
+      <p data-reveal style="margin-top:2rem"><a href="/work-with-me" class="arrow-link" data-magnetic>All the ways to work with me <Arrow /></a></p>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,71 @@
+---
+import Base from '../../layouts/Base.astro';
+import MediaItem from '../../components/MediaItem.astro';
+import Arrow from '../../components/Arrow.astro';
+import { projects, DISCIPLINES } from '../../lib/content';
+export function getStaticPaths() {
+  return projects().map((p) => ({ params: { slug: p.slug } }));
+}
+const { slug } = Astro.params;
+const all = projects();
+const p = all.find((x) => x.slug === slug)!;
+const d = DISCIPLINES.find((x) => x.key === p.discipline)!;
+const i = all.indexOf(p);
+const prev = all[(i - 1 + all.length) % all.length];
+const next = all[(i + 1) % all.length];
+// how each picture is treated: technology screenshots dissolve from static; the first engineering site photo is drawn, the rest surveyed
+let firstPhoto = true;
+const modeFor = (src: string) => {
+  const photo = !src.endsWith('.svg') && src !== 'diagram:reconciliation';
+  if (!photo) return 'plain';
+  if (p.discipline === 'technology') return 'static';
+  if (p.discipline === 'engineering' && !/slide|group_/.test(src)) {
+    if (firstPhoto) { firstPhoto = false; return 'line'; }
+    return 'survey';
+  }
+  return 'plain';
+};
+const media = p.media.map((m) => ({ m, mode: modeFor(m.src) }));
+const sections = [
+  ['Context', p.context, 'p'],
+  ['What I did', p.role, 'ul'],
+  ['How it worked', p.process, 'ul'],
+  ['Outcomes', p.outcomes, 'ul'],
+  ['Observed, not executed', p.observed, 'ul'],
+] as const;
+---
+<Base title={p.title} description={p.summary}>
+  <section class="page-head"><div class="wrap">
+    <span class="mono"><a class="mono-acc text-link" href={d.href}>{d.number} · {d.title}</a> · {p.involvement}</span>
+    <h1 class="h1" data-split>{p.title}</h1>
+    <p class="lead" data-reveal>{p.summary}</p>
+  </div></section>
+
+  <section class="wrap">
+    <dl class="facts" data-reveal>
+      {p.org && <div><dt>Organisation</dt><dd>{p.org}</dd></div>}
+      {p.dates && <div><dt>Dates</dt><dd>{p.dates}</dd></div>}
+      {p.facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+    </dl>
+
+    {media.length > 0 && <div class:list={['gallery', { 'gallery-tech': p.discipline === 'technology' }]} style="margin:clamp(3rem,6vw,5rem) 0">{media.map(({ m, mode }) => <MediaItem m={m} mode={mode} />)}</div>}
+
+    <div style="margin-top:3rem">
+      {sections.filter(([, v]) => v && v.length).map(([title, v, kind]) => (
+        <div class="cs-sec" data-reveal>
+          <h2>{title}</h2>
+          <div class="body-lg">{kind === 'p' ? v.map((t) => <p>{t}</p>) : <ul class="bul">{v.map((t) => <li>{t}</li>)}</ul>}</div>
+        </div>
+      ))}
+      {p.stack.length > 0 && <div class="cs-sec" data-reveal><h2>Tools</h2><div><ul class="chips">{p.stack.map((t) => <li>{t}</li>)}</ul></div></div>}
+      {p.links.length > 0 && <div class="cs-sec" data-reveal><h2>Links</h2><div style="display:flex;flex-wrap:wrap;gap:.8rem">{p.links.map((l) => <a class="arrow-link" href={l.url} target="_blank" rel="noopener" data-magnetic>{l.label} <Arrow /></a>)}</div></div>}
+      {p.note && <div class="cs-sec"><h2>Note</h2><div><p class="muted">{p.note}</p></div></div>}
+    </div>
+
+    <nav class="pager" aria-label="More work">
+      <a href={`/work/${prev.slug}`}><span class="mono">Previous</span><div class="t">{prev.title}</div></a>
+      <a href={`/work/${next.slug}`}><span class="mono">Next</span><div class="t">{next.title}</div></a>
+    </nav>
+    <div style="height:clamp(4rem,8vw,7rem)"></div>
+  </section>
+</Base>

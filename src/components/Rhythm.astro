@@ -1,0 +1,8 @@
+---
+const { items = [] } = Astro.props;
+---
+<ol class="rhythm">
+  {items.map((r: any, i: number) => (
+    <li data-reveal data-delay={i * 0.06}><span class="when mono">{r.when}</span><span class="what">{r.what}</span></li>
+  ))}
+</ol>

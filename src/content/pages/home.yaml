@@ -1,0 +1,24 @@
+kicker: Finance & Operations · Civil Engineering · Technology
+headline: Joshua Edo
+intro: I work in finance and operations. I trained as a civil engineer, and I've been building websites since 2022.
+heroStats:
+- value: 400+
+  label: partners settled with every day
+- value: 2,000
+  label: transactions on the busiest days
+- value: 0.5%
+  label: the highest daily variance I'd accept
+financeTitle: Finance & Operations
+financeText:
+- For 18 months I ran Chappler, a marketplace operations business that worked for one client. Every day, money went out to more than 400 partners, and by the evening it had to match the orders that came back.
+- It usually did, to within 0.5%. When it didn't, I traced the gap before the next payout went out.
+engineeringTitle: Civil Engineering
+engineeringText:
+- I studied civil engineering at the University of Uyo. I spent 24 weeks interning at Victor Attah International Airport, mostly on the new terminal and in its site lab, and later inspected two buildings at a school in Uyo.
+- For my final-year project I tested how much cement it takes to make a weak local soil usable. At 10%, its soaked CBR went up more than four times.
+technologyTitle: Technology
+technologyText:
+- I build with React, Next.js and TypeScript. Shop Josh is a store you browse by walking around a 3D room, and Z is a Reddit-style network I built from scratch. I also built this site.
+aboutTeaser: Outside work, it's mostly Chelsea and running. There's also a loaded fries ranking, which got out of hand.
+contactTitle: Work with me.
+contactText: Full-time roles, contracts, software projects or a collaboration. Tell me what you're working on.

@@ -1,0 +1,49 @@
+title: Shop Josh
+discipline: technology
+order: 1
+featured: true
+archived: false
+org: Personal project
+dates: Apr 2024 – Oct 2024
+involvement: Designed and built
+summary: A store you walk into. The home page is a 3D bedroom, and the clothes, shoes and gadgets lying around it are the catalogue.
+facts:
+- label: Storefront
+  value: Isometric 3D room with clickable hotspots
+- label: Behind it
+  value: Ecommerce Engine, my own store CMS
+- label: Catalogue
+  value: Topwear, Tabi ankle boots, tech, books, skincare
+context:
+- 'Most online stores open on a grid of products. This one opens on a room: hoodies thrown over the sofa, sneakers on the rug, a lamp on the nightstand. Each white dot takes you into a category, the way you''d go through someone''s actual room.'
+role:
+- Built Ecommerce Engine, a TypeScript system for products, categories and orders.
+- 'Built Shop Josh on top of it: the room, the category pages, a cart, and infinite scrolling with React Query.'
+- Served the images through Cloudinary and Sirv.
+process: []
+outcomes: []
+observed: []
+media:
+- src: /images/work/tech/shop-room.webp
+  alt: 'Shop Josh home page: an isometric bedroom with clickable hotspots'
+  caption: The storefront. Every white dot opens a category.
+  wide: true
+- src: /images/work/tech/shop-grid.webp
+  alt: Shop Josh product grid
+  caption: 'Behind the room: the catalogue, served by Ecommerce Engine.'
+  wide: true
+stack:
+- TypeScript
+- Next.js
+- NextAuth
+- Prisma
+- Zod
+- React Query
+- Tailwind CSS
+links:
+- label: Shop Josh
+  url: https://shop.joshuaedo.com
+- label: Ecommerce Engine
+  url: https://ece.joshuaedo.com/
+cover: /images/work/tech/shop-room.webp
+note: ''

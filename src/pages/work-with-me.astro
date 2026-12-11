@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Arrow from '../components/Arrow.astro';
+import { page, asset } from '../lib/content';
+const r = page('resume');
+const s = page('settings');
+---
+<Base title="Work with me" description={r.seoDescription}>
+  <section class="page-head"><div class="wrap">
+    <span class="mono mono-acc">{r.kicker}</span>
+    <h1 class="h1" data-split>{r.title}</h1>
+    <p class="lead" data-reveal style="max-width:46rem">{r.intro}</p>
+  </div></section>
+
+  <section class="wrap ways" aria-label="Ways to work with me">
+    <article class="way" data-reveal>
+      <span class="mono way-n">01</span>
+      <h2>{r.emailTitle}</h2>
+      <p class="muted">{r.emailText}</p>
+      <a href={`mailto:${s.email}?subject=${encodeURIComponent('Working together')}`} class="way-cta" data-magnetic><span class="way-mail">{s.email}</span> <Arrow class="icon-sm" /></a>
+      <button type="button" class="way-copy mono" data-copy-email>Copy address</button>
+    </article>
+
+    {r.formUrl && (
+      <article class="way way-main" data-reveal data-delay="0.06">
+        <span class="mono way-n">02</span>
+        <h2>{r.formTitle}</h2>
+        <p>{r.formText}</p>
+        <a href={r.formUrl} target="_blank" rel="noopener" class="way-cta" data-magnetic>{r.formLabel} <Arrow class="icon-sm" /></a>
+      </article>
+    )}
+
+    <article class="way" data-reveal data-delay="0.12">
+      <span class="mono way-n">{r.formUrl ? '03' : '02'}</span>
+      <h2>{r.resumeTitle}</h2>
+      <p class="muted">{r.resumeText} <span class="mono">Updated {r.updated}.</span></p>
+      <ul class="way-dl">
+        {r.downloads.map((d: any) => (
+          <li><a href={asset(d.file)} download data-magnetic><span>{d.label}<br /><span class="mono">{d.note} · PDF</span></span><Arrow class="icon-md" /></a></li>
+        ))}
+      </ul>
+    </article>
+  </section>
+
+  <section class="wrap" aria-label="Resume preview">
+    <div class="prev-pages" style="margin:clamp(3rem,6vw,5rem) 0 clamp(5rem,9vw,8rem)">
+      {r.previews.map((src: string, i: number) => <img data-reveal data-delay={String(i * 0.1)} src={asset(src)} alt={`Resume VX, page ${i + 1}`} loading="lazy" decoding="async" width="1240" height="1754" />)}
+    </div>
+  </section>
+</Base>

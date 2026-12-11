@@ -1,0 +1,58 @@
+title: New International Terminal, Victor Attah International Airport
+discipline: engineering
+order: 1
+featured: true
+archived: false
+org: Ibom Airport Development Company Ltd.
+dates: May 2023 – Oct 2023
+involvement: 'Internship (SIWES): site and lab'
+summary: 24 weeks on a new airport terminal, in its site lab, and on building maintenance. In 2026 I flew out of it.
+facts:
+- label: Duration
+  value: 24 weeks
+- label: Department
+  value: Maintenance and Engineering
+- label: On the terminal
+  value: 15 weeks
+- label: Record
+  value: A weekly SIWES logbook and report
+context:
+- Ibom Airport Development Company was building a new international terminal. I spent three weeks in maintenance, fifteen on the terminal and its PW site lab, then six more in maintenance at the admin block and the domestic terminal.
+role:
+- Checked finished work against the engineering drawings, recorded measurements and photos, wrote progress reports and sat in on site meetings.
+- Ran concrete cube compressive strength tests at 3, 7 and 28 days (C30 for the elevator walls), slump tests, sieve analysis, water absorption, liquid and plastic limits, and compaction.
+- Helped with aggregate impact, crushing and abrasion value tests.
+- Followed the sewage pit excavation, formwork, reinforcement, 1:2:3 concrete casting and curing, expansion joints, gypsum and acoustic ceilings, and epoxy coatings.
+- 'On the maintenance rotation: HVAC servicing, power synchronisation, electrical and lighting repairs, water transfer and runway lighting.'
+process:
+- Checking finished elements against the drawings.
+- Concrete quality control with cube strength and slump.
+- Aggregate and soil checks in the site lab.
+outcomes:
+- 24 weeks across construction, lab testing and maintenance.
+- Final report presented to my supervisor in week 24.
+observed:
+- Columns, beams and slabs, roofing and drainage going up.
+- In-situ density by the core cutter method.
+- Epoxy flooring in the MRO hangar.
+media:
+- src: /images/work/siwes_terminal.webp
+  alt: The new international terminal under construction
+  caption: The terminal in 2023, from my SIWES report.
+  wide: false
+- src: /images/work/siwes_cubes.webp
+  alt: Concrete cubes prepared for compressive strength testing
+  caption: Cubes waiting to be crushed.
+  wide: false
+- src: /images/work/stagesC.svg
+  alt: Bar showing how the 24 weeks were split
+  caption: Where the 24 weeks went, from my logbook.
+  wide: true
+stack:
+- Engineering drawings
+- Compression testing
+- Slump cone
+- Sieve analysis
+links: []
+cover: ''
+note: ''

@@ -1,0 +1,49 @@
+title: Daily Reconciliation and Controls
+discipline: finance
+order: 1
+featured: true
+archived: false
+org: Chappler
+dates: Feb 2025 – Jul 2026
+involvement: Founder & Operations Lead · I designed and ran it
+summary: How every day's money got matched to every day's orders, within 0.5%.
+facts:
+- label: Volume
+  value: Up to 2,000 transactions a day
+- label: Variance
+  value: Within 0.5% of the day's value
+- label: Partners
+  value: 400+, through six managers
+- label: Tools
+  value: Notion, Excel, Google Sheets
+context:
+- Chappler worked for a single client. Each morning, working capital went out to partners. Through the day, orders came back done or failed, refunds came due, and expenses kept running. With six managers and more than 400 partners in the chain, a small gap on Monday could be a big one by Friday.
+- So the rule was that by the end of each day, every naira that went out had to be accounted for.
+role:
+- 'Set up the records: one entry per partner, per day, in one place.'
+- Built the data-collection forms, partner database, payment records and reconciliation templates.
+- Reconciled money out, orders fulfilled, refunds, outstanding balances and expenses every day.
+- Traced every shortfall to the manager and the step where it happened, then added a check so it couldn't happen that way again.
+- Wrote a settlement report before every payout.
+process:
+- Managers sent in their partners' daily records through Notion forms.
+- Excel and Google Sheets templates matched money out against orders fulfilled, then accounted for refunds, balances and expenses.
+- If the variance was over 0.5%, the payout waited until I knew why.
+- Every payout had a settlement report behind it, and every shortfall ended with a new check.
+outcomes:
+- Daily variance stayed within 0.5% of the day's transaction value.
+- Shortfalls were traced manager by manager, and the checks stopped them coming back.
+- The daily records were later what answered the banks' compliance questions.
+observed: []
+media:
+- src: diagram:reconciliation
+  alt: Diagram of the daily reconciliation and settlement flow
+  caption: From partner records to payout, on a normal day.
+  wide: true
+stack:
+- Notion
+- Microsoft Excel
+- Google Sheets
+links: []
+cover: ''
+note: ''

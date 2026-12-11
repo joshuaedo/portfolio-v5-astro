@@ -1,0 +1,33 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import ReconDiagram from './ReconDiagram.astro';
+import StaticImage from './StaticImage.astro';
+import SurveyPhoto from './SurveyPhoto.astro';
+import LinePhoto from './LinePhoto.astro';
+// mode: 'static' (technology screenshots), 'line' (lead engineering photo), 'survey' (other engineering photos), 'plain'
+const { m, mode = 'plain' } = Astro.props;
+const isSvg = m.src.endsWith('.svg') && m.src.startsWith('/');
+let svg = '';
+if (isSvg) {
+  svg = fs.readFileSync(path.join(process.cwd(), 'public', m.src), 'utf8')
+    .replace('<svg ', `<svg role="img" aria-label="${m.alt.replace(/"/g, '&quot;')}" `);
+}
+const photo = !isSvg && m.src !== 'diagram:reconciliation';
+---
+<figure class:list={[{ wide: m.wide && !(photo && mode !== 'plain' && mode !== 'static') }, `m-${photo ? mode : 'fig'}`]} data-reveal>
+  {m.src === 'diagram:reconciliation' ? (
+    <div class="frame diagram"><ReconDiagram /></div>
+  ) : isSvg ? (
+    <div class="frame"><Fragment set:html={svg} /></div>
+  ) : mode === 'static' ? (
+    <StaticImage src={m.src} alt={m.alt} />
+  ) : mode === 'line' ? (
+    <LinePhoto src={m.src} alt={m.alt} />
+  ) : mode === 'survey' ? (
+    <SurveyPhoto src={m.src} alt={m.alt} />
+  ) : (
+    <div class="frame photo"><img src={m.src} alt={m.alt} loading="lazy" decoding="async" /></div>
+  )}
+  <figcaption>{m.caption}</figcaption>
+</figure>
