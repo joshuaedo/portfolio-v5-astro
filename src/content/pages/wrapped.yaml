@@ -1,195 +1,242 @@
 title: 2026, wrapped
 slides:
-- kind: cover
-  kicker: '2026'
-  title: 2026, wrapped.
-  body: My year, or at least the parts worth telling. Tap or swipe to move through it. Space pauses.
-  tone: violet
-- kind: text
-  kicker: 6 March
-  title: 'Lesson one: never cheat on your barber.'
-  body: I only wanted a touch-up, so I went to some random barber close by instead of my usual guy. Halfway through, I knew it was over. I told him to take everything off, and my eyes actually got hot. After that, 60 days with no razor and a hat with every single outfit. Try doing that with a button-up.
-  tone: lilac
-- kind: text
-  kicker: 4 March
-  title: One photo. Ten people asking if we were models.
-  body: 'Erry and Toro are two of the best-dressed people I''ve ever met, and that night was the first time I got to hang out with both of them at once. The party we went to was dead. Didn''t matter. The pregame was the night.
+  - kind: cover
+    kicker: '2026'
+    title: 2026, wrapped.
+    body: >-
+      My year, or at least the parts worth telling. Tap or swipe to move through
+      it. Space pauses.
+    tone: violet
+    items: []
+  - kind: text
+    kicker: 6 March
+    title: 'Lesson one: never cheat on your barber.'
+    body: >-
+      I only wanted a touch-up, so I went to some random barber close by instead
+      of my usual guy. Halfway through, I knew it was over. I told him to take
+      everything off, and my eyes actually got hot. After that, 120 days with no
+      razor and a hat with every single outfit. Try doing that with a button-up.
+    tone: lilac
+    items: []
+  - kind: text
+    kicker: 4 March
+    title: People asked if we were models.
+    body: >-
+      Erry and Toro are two of the best-dressed people I've ever met, and that
+      night was the first time I got to hang out with both of them at once. The
+      party we went to was dead. Didn't matter. The pregame was the night.
 
 
-    We took one photo at Moscow. I posted it the next day and my phone just kept buzzing all day, everyone asking if we were models. It felt really good. Not just being around them, but being able to hang.'
-  tone: violet
-- kind: text
-  kicker: April to July
-  title: 85 kg this time last year. 69.3 kg on 8 July.
-  body: 'At the end of April I started a cut, which basically means losing fat on purpose. I wanted to see if I could actually do it. The first two weeks were easy. Then the scale got stuck at 75 kg for 38 days while I was doing everything right. It drove me insane. I went offline for a while.
+      We took one photo at Moscow. I posted it the next day and my phone just
+      kept buzzing all day, everyone asking if we were models. It felt really
+      good. Not just being around them, but being able to hang.
+    tone: violet
+    items: []
+  - kind: text
+    kicker: April to July
+    title: 85 kg this time last year. 69.3 kg on 8 July.
+    body: >-
+      At the end of April, I started a cut; I wanted to see if I could actually
+      do it. The first two weeks were easy. Then the scale got stuck at 75 kg
+      for 38 days while I was doing everything right. It drove me insane. I went
+      offline for a while.
 
 
-    Then it moved, and it kept moving. Over 15 kg in a year. Nobody asked me to do this. I just wanted to know if I could. Now I know.'
-  tone: lilac
-- kind: text
-  kicker: Ten days in Abuja
-  title: I met more new people in one week than I ever have.
-  body: 'That was the whole point of the trip. I wasn''t there to see Abuja, I was there to meet Abuja people.
+      Then it moved, and it kept moving. Over 15 kg in a few months. Nobody
+      asked me to do this. I just wanted to know if I could. Now I know.
+    tone: lilac
+    items: []
+  - kind: text
+    kicker: Ten days in Abuja
+    title: I met more new people in one week than I ever have.
+    body: >-
+      In movies, people meet strangers at a bar, start talking and leave as
+      friends. That never happened to me in real life. I was never the one who
+      spoke first.
 
 
-    A guy at Studio 88 complimented my outfit, turned out to be from Akwa Ibom, and is childhood friends with someone I know. Erry''s friends, then their friends. An old classmate in Karu, which is a lot further than it looks on the map. And half the people I used to see around Uyo, who apparently all moved to Abuja after school.'
-  tone: violet
-- kind: football
-  kicker: Football
-  title: Chelsea, Chelsea, Chelsea, Chelsea, Chelsea, Chelsea.
-  body: Caicedo is somehow our best midfielder, centre back and right back. Estêvão has me typing his name in all caps. And João Pedro is a proper striker. Finally.
-  tone: dark
-- kind: run
-  kicker: 14 November
-  title: 21.1 km, ten days before I turned 24.
-  body: 'One night, sitting out with Erry and his friends, Nnamdi asked what I''d been scared to try. I said a half marathon before my birthday. The next Saturday, I ran it. Hardest thing I''ve done this year, maybe ever.
+      In Abuja, I was. Turns out that's most of it. You just open your mouth.
+    tone: violet
+    items: []
+  - kind: run
+    kicker: 14 November
+    title: 21.1 km, ten days before I turned 24.
+    body: >-
+      One night, sitting out with Erry and his friends, Nnamdi asked what I'd
+      been scared to try. I said a half marathon before my birthday. The next
+      Saturday, I ran it. Hardest thing I've done this year, maybe ever. 
 
 
-    Everyone who has finished one is probably insane. Which is why next year I''m running a full one.'
-  tone: dark
-- kind: fries
-  kicker: Food of the year
-  title: Loaded fries, everywhere I went.
-  body: My favourite food this year. Every city I went to, I found some and rated them.
-  tone: lilac
-- kind: music
-  kicker: Music
-  title: 62,954 minutes. Top 3% of listeners.
-  body: Drake finds a way to sneak in every year. My real top artist this year was Odeal. I'm in his top 0.05%, and Nights In The Sun was my song of the year.
-  tone: dark
-- kind: numbers
-  kicker: 2026 in numbers
-  title: The year, counted.
-  body: ''
-  tone: violet
-  items:
-  - 62,954 | minutes of music
-  - 21.1 km | longest run
-  - 15 kg | lighter than this time last year
-  - 95 kg | bench, up from 75 in January
-  - 60 | days without a razor
-  - 7 | loaded fries spots rated
-  - 1 | new city. Calabar. Underwhelming.
-  - 0 | idea who sent me those Birkenstocks
-- kind: list
-  kicker: Where I went
-  title: Four cities, four verdicts.
-  body: ''
-  tone: dark
-  items:
-  - Uyo. Home. It's getting more interesting every year. There's an alté scene now, and I felt old at it.
-  - Port Harcourt. Better than Uyo and Calabar. No debate.
-  - Calabar. Uyo 2.0. Glad I went, not rushing back.
-  - Abuja. Everything is far from everything, so you need a car. I might live there next year anyway.
-- kind: list
-  kicker: Firsts
-  title: Things I did for the first time this year.
-  body: ''
-  tone: lilac
-  items:
-  - Swam in a pool for the first time in ten years.
-  - Went to the beach for the first time since I was a kid.
-  - Shot an ad. For matcha, which tastes like Lipton.
-  - Ran 10 km, then 21.1.
-  - Went completely bald. Never again.
-  - Rode a pendulum ride high enough that all I could see was sky. Skydiving is next.
-- kind: list
-  kicker: Lessons
-  title: Things I learned this year.
-  body: ''
-  tone: dark
-  items:
-  - Progress doesn't always show up when you want it to. The scale taught me that.
-  - I'm at my best when I have something to look forward to. Just planning the Abuja trip pulled me out of a bad stretch.
-  - A whole day spent on yourself still counts as productive.
-  - If enough people tell you the same thing about yourself, listen, even if you can't see it yet.
-  - How you look changes how people treat you. That's not the main reason I did it, but it's true.
-  - I don't enjoy parties as much as I pretend to. The pregame is usually better.
-  - Whatever you've been putting off, start now. Not next week.
-  - I love hotels.
-- kind: outro
-  kicker: That's 2026
-  title: That was 2026.
-  body: Some of it was great, some of it wasn't, and most of it is worth remembering. The longer version lives on my birthday site.
-  tone: violet
+      Everyone who has finished one is probably insane. Which is why next year
+      I'm running a full one. 
+    tone: dark
+    items: []
+  - kind: fries
+    kicker: Food of the year
+    title: Loaded fries, everywhere I went.
+    body: >-
+      My favourite food this year. Every city I went to, I found some and rated
+      them.
+    tone: lilac
+    items: []
+  - kind: music
+    kicker: Music
+    title: 62,954 minutes. Top 3% of listeners.
+    body: >-
+      Drake finds a way to sneak in every year. My real top artist this year was
+      Odeal. I'm in his top 0.05%, and Nights In The Sun was my song of the
+      year.
+    tone: dark
+    items: []
+  - kind: numbers
+    kicker: 2026 in numbers
+    title: The year, counted.
+    tone: violet
+    items:
+      - 62,954 | minutes of music
+      - 21.1 km | longest run
+      - 15 kg | down by July
+      - 95 kg | bench, up from 75 in January
+      - 120 | days without a razor
+      - 7 | loaded fries spots rated
+      - 1 | new city. Calabar. Underwhelming.
+      - 0 | idea who sent me those Birkenstocks
+  - kind: list
+    kicker: Where I went
+    title: Four cities, four verdicts.
+    tone: dark
+    items:
+      - >-
+        Uyo. Home. It's getting more interesting every year. There's an alté
+        scene now, and I felt old at it.
+      - Port Harcourt. Better than Uyo and Calabar. No debate.
+      - Calabar. Uyo 2.0. Glad I went, not rushing back.
+      - >-
+        Abuja. Everything is far from everything, so you need a car. I might
+        live there next year anyway.
+  - kind: list
+    kicker: Firsts
+    title: Things I did for the first time this year.
+    tone: lilac
+    items:
+      - Ran a full kilometer without stopping, then 21.1.
+      - Swam in a pool for the first time in ten years.
+      - Rode a park ride high enough that all I could see was sky.
+      - Went to the beach for the first time since I was a kid.
+      - Went completely bald. Never again.
+      - Benched 95kg.
+      - Shot an ad. For matcha, which tastes like Lipton.
+      - Registered to vote.
+      - Rode a train and a speedboat.
+      - Dyed my hair blonde.
+  - kind: list
+    kicker: Lessons
+    title: Things I learned this year.
+    tone: dark
+    items:
+      - >-
+        Progress doesn't always show up when you want it to. The scale taught me
+        that.
+      - >-
+        I'm at my best when I have something to look forward to. Just planning
+        the Abuja trip pulled me out of a bad stretch.
+      - A whole day spent on yourself still counts as productive.
+      - >-
+        If enough people tell you the same thing about yourself, listen, even if
+        you can't see it yet.
+      - >-
+        How you look changes how people treat you. That's not the main reason I
+        did it, but it's true.
+      - >-
+        I don't enjoy parties as much as I pretend to. The pregame is usually
+        better.
+      - Whatever you've been putting off, start now. Not next week.
+      - I love hotels.
+  - kind: outro
+    kicker: That's 2026
+    title: That was 2026.
+    body: >-
+      Some of it was great, some of it wasn't, and most of it is worth
+      remembering. The longer version lives on my birthday site.
+    tone: violet
+    items: []
 football:
-  image: ''
-  imageAlt: ''
-  credit: ''
   player: João Pedro
 running:
   stats:
-  - value: 21.1 km
-    label: distance
-  - value: '2:44:54'
-    label: finish time
-  - value: '5:55'
-    label: fastest km, the last one
+    - value: 21.1 km
+      label: distance
+    - value: '2:44:54'
+      label: finish time
+    - value: '5:55'
+      label: fastest km, the last one
 fries:
   seriesName: Are Those Loaded Fries Loaded?
   seriesUrl: https://www.tiktok.com/@errydickson/video/7707230227507711250
   places:
-  - place: Chop7even
-    taste: 9.5
-    filling: 9.2
-    ratio: 9.0
-    cheese: 9.0
-    service: 5.5
-    price: 9.7
-  - place: Genesis
-    taste: 8.2
-    filling: 8.5
-    ratio: 8.6
-    cheese: 9.5
-    service: 8.5
-    price: 5.5
-  - place: Street13
-    taste: 8.5
-    filling: 8.6
-    ratio: 8.0
-    cheese: 4.5
-    service: 8.5
-    price: 9.8
-  - place: Brisa
-    taste: 7.1
-    filling: 8.5
-    ratio: 7.7
-    cheese: 5.3
-    service: 8.5
-    price: 1.5
-  - place: 24/7
-    taste: 5.5
-    filling: 9.0
-    ratio: 3.5
-    cheese: 1.5
-    service: 8.0
-    price: 5.5
-  - place: Nosh
-    taste: 6.5
-    filling: 8.5
-    ratio: 3.5
-    cheese: 1.5
-    service: 5.0
-    price: 5.5
-  - place: Adina
-    taste: 2.5
-    filling: 3.5
-    ratio: 3.5
-    cheese: 1.5
-    service: 8.0
-    price: 8.5
+    - place: Chop7even
+      taste: 9.5
+      filling: 9.2
+      ratio: 9
+      cheese: 9
+      service: 5.5
+      price: 9.7
+    - place: Genesis
+      taste: 8.2
+      filling: 8.5
+      ratio: 8.6
+      cheese: 9.5
+      service: 8.5
+      price: 5.5
+    - place: Street13
+      taste: 8.5
+      filling: 8.6
+      ratio: 8
+      cheese: 4.5
+      service: 8.5
+      price: 9.8
+    - place: Brisa
+      taste: 7.1
+      filling: 8.5
+      ratio: 7.7
+      cheese: 5.3
+      service: 8.5
+      price: 1.5
+    - place: 24/7
+      taste: 5.5
+      filling: 9
+      ratio: 3.5
+      cheese: 1.5
+      service: 8
+      price: 5.5
+    - place: Nosh
+      taste: 6.5
+      filling: 8.5
+      ratio: 3.5
+      cheese: 1.5
+      service: 5
+      price: 5.5
+    - place: Adina
+      taste: 2.5
+      filling: 3.5
+      ratio: 3.5
+      cheese: 1.5
+      service: 8
+      price: 8.5
 music:
   artists:
-  - Drake
-  - Odeal
-  - Tems
-  - Asake
-  - Wizkid
+    - Drake
+    - Odeal
+    - Tems
+    - Asake
+    - Wizkid
   wrapped:
-  - /images/about/wrapped/1-minutes.jpg
-  - /images/about/wrapped/2-artists.jpg
-  - /images/about/wrapped/3-songs.jpg
-  - /images/about/wrapped/4-albums.jpg
-  - /images/about/wrapped/5-genres.jpg
-  - /images/about/wrapped/6-playlists.jpg
-seoDescription: 'Joshua Edo''s 2026, wrapped: a bad haircut, a good photo, a long cut, ten days in Abuja, Chelsea, a half marathon and loaded fries.'
+    - /images/about/wrapped/music/wrapped/0.jpg
+    - /images/about/wrapped/music/wrapped/1.jpg
+    - /images/about/wrapped/music/wrapped/2.jpg
+    - /images/about/wrapped/music/wrapped/3.jpg
+    - /images/about/wrapped/music/wrapped/4.jpg
+    - /images/about/wrapped/music/wrapped/5.jpg
+seoDescription: >-
+  Joshua Edo's 2026, wrapped: a bad haircut, a good photo, a long cut, ten days
+  in Abuja, a half marathon and loaded fries.
