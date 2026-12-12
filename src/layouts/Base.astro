@@ -20,13 +20,21 @@ const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', Astro.si
 const person = {
   '@context': 'https://schema.org',
   '@type': 'Person',
+  '@id': 'https://joshuaedo.com/#person',
   name: s.name,
+  // other names people search for
+  alternateName: ['Josh Edo', 'Josh.'],
+  givenName: 'Joshua',
+  familyName: 'Edo',
   url: 'https://joshuaedo.com',
+  // the one photo Google should treat as "him" (also the link-preview image; never shown on the pages)
+  image: s.ogImage,
+  homeLocation: { '@type': 'Place', name: 'Uyo, Nigeria' },
   email: `mailto:${s.email}`,
   jobTitle: s.disciplines,
   knowsAbout: ['Financial operations', 'Reconciliation', 'Financial controls', 'Civil engineering', 'Site inspection', 'Materials testing', 'Front-end development'],
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Uyo' },
-  sameAs: s.socials.map((l: any) => l.url),
+  sameAs: [...s.socials.map((l: any) => l.url), s.strava].filter(Boolean),
 };
 ---
 <!doctype html>
