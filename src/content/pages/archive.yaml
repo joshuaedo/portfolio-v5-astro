@@ -40,10 +40,6 @@ items:
   year: '2023'
   note: Movie trailers with Firebase sign-in.
   url: https://youtu.be/krHx-I6npkM
-- title: jQuerius
-  year: '2023'
-  note: A Telegram bot I made while learning Express.
-  url: https://t.me/joshuaedo_bot
 - title: Style Your Div
   year: '2023'
   note: A small playground for editing CSS on the page.
