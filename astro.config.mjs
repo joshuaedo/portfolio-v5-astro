@@ -18,5 +18,21 @@ export default defineConfig({
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   trailingSlash: 'never',
   // the old resume address still works
-  redirects: { '/resume': '/work-with-me' },
+  redirects: {
+    '/resume': '/work-with-me',
+    // v4 addresses still in Google's index
+    '/projects': '/work',
+    '/projects/knf-school': '/work/knowledge-fountain-website',
+    '/projects/sandra': '/work/sandra-blog',
+    '/projects/shop-josh': '/work/shop-josh',
+    '/projects/ecommerce-engine': '/work/shop-josh',
+    '/projects/z': '/work/z-social-network',
+    '/projects/cakkie': '/work/cakkie-admin',
+    '/projects/birthday': '/archive',
+    '/projects/zuri-portfolio': '/archive',
+    '/projects/spotify': '/archive',
+    '/projects/blog': '/archive',
+    '/projects/jquerius': '/archive',
+    '/projects/ryter': '/archive',
+  },
 });
