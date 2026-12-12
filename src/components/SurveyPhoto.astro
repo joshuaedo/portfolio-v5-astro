@@ -1,9 +1,15 @@
 ---
 // Site photo in violet duotone, uncovered square by square; hover shows colour and a crosshair with grid references.
-const { src, alt, ratio = '4/3', label = '' } = Astro.props;
+// If smaller copies exist next to the photo (name-360.webp, name-720.webp), phones get those instead of the full file.
+import fs from 'node:fs';
+import path from 'node:path';
+const { src, alt, ratio = '4/3', label = '', sizes = '(max-width: 760px) 46vw, 340px' } = Astro.props;
+const base = src.replace(/\.webp$/, '');
+const widths = [360, 720].filter((w) => fs.existsSync(path.join(process.cwd(), 'public', `${base}-${w}.webp`)));
+const srcset = widths.length ? widths.map((w) => `${base}-${w}.webp ${w}w`).join(', ') : undefined;
 ---
 <div class="survey" data-survey style={`aspect-ratio:${ratio}`}>
-  <img src={src} alt={alt} loading="lazy" decoding="async" />
+  <img src={src} srcset={srcset} sizes={srcset ? sizes : undefined} alt={alt} loading="lazy" decoding="async" />
   <div class="cells" aria-hidden="true"></div>
   <div class="xh" aria-hidden="true"><span class="h"></span><span class="v"></span><span class="c"></span></div>
   {label && <span class="tagl mono" aria-hidden="true">{label}</span>}
