@@ -9,6 +9,8 @@ import { page } from '../lib/content';
 interface Props { title?: string; description?: string; footer?: boolean }
 const s = page('settings');
 const { title, description = s.seoDescription, footer = true } = Astro.props;
+// the loader title, one span per word so each can slide in on its own
+const ptWords = (title || 'Josh').replace(/\.$/, '').split(/\s+/);
 const fullTitle = title ? `${title} · ${s.name}` : s.seoTitle;
 const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', Astro.site).href;
 const person = {
@@ -64,7 +66,7 @@ const person = {
     <div class="cursor-ring" aria-hidden="true" transition:persist="cursor-ring"></div>
     <div class="preview" aria-hidden="true" data-preview transition:persist="preview"><img alt="" /></div>
     <div class="toast" role="status" aria-live="polite" data-toast transition:persist="toast"></div>
-    <div class="pt" aria-hidden="true" data-pt transition:persist="pt"><span class="pt-t"><span data-pt-title>{title || 'Josh'}</span><i>.</i></span></div>
+    <div class="pt" aria-hidden="true" data-pt transition:persist="pt"><span class="pt-t" data-pt-title>{ptWords.map((w, k) => <span class="w" style={`--i:${k}`}><span>{w}{k === ptWords.length - 1 && <i>.</i>}</span></span>)}</span></div>
     <SpeedInsights />
     <script>
       import { boot } from '../scripts/main';

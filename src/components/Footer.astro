@@ -11,7 +11,7 @@ const featured = projects().filter((p) => p.featured);
       <div class="col wide">
         <h2><a href="/work-with-me" class="text-link">Work with me</a></h2>
         <p class="email-line" style="margin:0 0 1rem"><a href={`mailto:${s.email}`} class="text-link">{s.email}</a></p>
-        <p class="muted" style="margin:0">Press <span class="kbd">E</span> anywhere to copy it.</p>
+        <p class="muted kbd-hint" style="margin:0">Press <span class="kbd">E</span> anywhere to copy it.</p>
       </div>
       <div class="col">
         <h2>Pages</h2>
@@ -19,6 +19,7 @@ const featured = projects().filter((p) => p.featured);
           <li><a href="/">Home</a></li>
           {DISCIPLINES.map((d) => <li><a href={d.href}>{d.title}</a></li>)}
           <li><a href="/about">About</a></li>
+          <li><a href="/wrapped">2026, wrapped</a></li>
           <li><a href="/work-with-me">Work with me</a></li>
           <li><a href="/archive">Archive</a></li>
           <li><a href="/site-index">Index of everything</a></li>

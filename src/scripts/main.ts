@@ -133,7 +133,7 @@ function bootOnce() {
     if (path === (location.pathname.replace(/\/$/, '') || '/')) return;
     const src = ev.sourceElement as HTMLElement | undefined;
     const fromLink = src?.querySelector?.('.ti, .t')?.textContent || '';
-    if (ptTitle) ptTitle.textContent = NAMES[path] || fromLink.trim() || 'Josh';
+    if (ptTitle) setPtTitle(ptTitle, NAMES[path] || fromLink.trim() || 'Josh');
     pt.classList.remove('out'); void pt.offsetWidth; pt.classList.add('in');
     const original = ev.loader;
     ev.loader = async () => { await Promise.all([original(), new Promise((r) => setTimeout(r, 1000))]); };
@@ -330,6 +330,21 @@ function teardown() {
 }
 
 // First visit or a direct link: the same sheet starts over the page and lifts off once the page is ready.
+// Loader title: one masked span per word (staggered by --i), with the brand dot on the last word
+function setPtTitle(el: HTMLElement, text: string) {
+  const words = text.trim().replace(/\.$/, '').split(/\s+/);
+  el.replaceChildren(...words.map((w, k) => {
+    const outer = document.createElement('span');
+    outer.className = 'w';
+    outer.style.setProperty('--i', String(k));
+    const inner = document.createElement('span');
+    inner.textContent = w;
+    if (k === words.length - 1) { const dot = document.createElement('i'); dot.textContent = '.'; inner.append(dot); }
+    outer.append(inner);
+    return outer;
+  }));
+}
+
 // It never waits on the network; it only holds long enough to read the name.
 let entered = false;
 function enterSheet() {
@@ -339,13 +354,15 @@ function enterSheet() {
   if (!root.classList.contains('pt-boot')) return;
   const pt = document.querySelector<HTMLElement>('[data-pt]');
   if (!pt) { root.classList.remove('pt-boot'); return; }
+  pt.classList.add('boot');
+  void pt.offsetWidth; // make sure the hidden words were painted, so they animate in
   pt.classList.add('in');
   root.classList.remove('pt-boot');
   setTimeout(() => {
     pt.classList.add('out');
     const m = document.querySelector('main'); m?.classList.add('arrive'); setTimeout(() => m?.classList.remove('arrive'), 950);
-    setTimeout(() => pt.classList.remove('in', 'out'), 820);
-  }, 650);
+    setTimeout(() => pt.classList.remove('in', 'out', 'boot'), 820);
+  }, 850);
 }
 
 export function boot() {

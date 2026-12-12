@@ -36,13 +36,14 @@ const sections = [
 ---
 <Base title={p.title} description={p.summary}>
   <section class="page-head"><div class="wrap">
-    <span class="mono"><a class="mono-acc text-link" href={d.href}>{d.number} · {d.title}</a> · {p.involvement}</span>
+    <a class="cs-back" href={d.href}><span class="n">{d.number}</span>{d.title}</a>
     <h1 class="h1" data-split>{p.title}</h1>
     <p class="lead" data-reveal>{p.summary}</p>
   </div></section>
 
   <section class="wrap">
     <dl class="facts" data-reveal>
+      {p.involvement && <div><dt>Role</dt><dd>{p.involvement}</dd></div>}
       {p.org && <div><dt>Organisation</dt><dd>{p.org}</dd></div>}
       {p.dates && <div><dt>Dates</dt><dd>{p.dates}</dd></div>}
       {p.facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}

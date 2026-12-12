@@ -259,9 +259,10 @@ html.menu-open { overflow: hidden; }
 .facts dt { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); margin-bottom: 0.35rem; }
 .facts dd { margin: 0; }
 .cs-sec { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 2rem; padding: 3rem 0; border-top: 1px solid var(--line); }
+.cs-sec > h3 { grid-column: 1 / span 3; }
 .cs-sec > h2 { grid-column: 1 / span 3; font-family: var(--mono); font-size: 0.8rem; color: var(--violet); padding-top: 0.5rem; }
 .cs-sec > div { grid-column: 4 / span 8; }
-@media (max-width: 760px) { .cs-sec > h2, .cs-sec > div { grid-column: 1 / -1; } .cs-sec > h2 { margin-bottom: 1.2rem; } }
+@media (max-width: 760px) { .cs-sec > h2, .cs-sec > h3, .cs-sec > div { grid-column: 1 / -1; } .cs-sec > h2, .cs-sec > h3 { margin-bottom: 1.2rem; } }
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .gallery figure { margin: 0; }
 .gallery figure.wide { grid-column: 1 / -1; }
@@ -380,11 +381,6 @@ html.menu-open { overflow: hidden; }
 .pt { position: fixed; inset: 0; z-index: 90; background: var(--violet-deep); display: grid; place-items: center; transform: translateY(101%); pointer-events: none; visibility: hidden; }
 .pt.in { visibility: visible; transform: none; transition: transform 0.34s cubic-bezier(0.7, 0, 0.3, 1); }
 .pt.out { transform: translateY(-101%); transition: transform 0.42s cubic-bezier(0.7, 0, 0.3, 1); }
-.pt-t { font-family: var(--serif); font-size: clamp(2.6rem, 8vw, 6.5rem); color: #fff; line-height: 1; overflow: hidden; padding: 0.1em 0.2em; }
-.pt-t > * { display: inline-block; transform: translateY(110%); }
-.pt-t i { font-style: normal; color: #07060a; }
-.pt.in .pt-t > * { transform: none; transition: transform 0.45s var(--ease) 0.08s; }
-.pt.out .pt-t > * { transform: translateY(-110%); transition: transform 0.3s var(--ease-in-out); }
 
 /* finance rhythm */
 .rhythm { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); counter-reset: r; }
@@ -612,16 +608,13 @@ html:not(.js) .linework img { opacity: 1; }
 .pt { border-radius: 0; }
 .pt.in { visibility: visible; transform: none; border-radius: 28px 28px 0 0; transition: transform 0.75s cubic-bezier(0.76, 0, 0.24, 1), border-radius 0.75s var(--ease); }
 .pt.out { transform: translateY(-101%); border-radius: 0 0 28px 28px; transition: transform 0.8s cubic-bezier(0.76, 0, 0.24, 1), border-radius 0.8s var(--ease); }
-.pt.in .pt-t > * { transform: none; transition: transform 0.6s var(--ease) 0.3s; }
-.pt.out .pt-t > * { transform: none; transition: none; }
 main.arrive { animation: arrive 0.9s var(--ease) both; }
 @keyframes arrive { from { transform: translateY(60px); opacity: 0.4; } }
 @media (prefers-reduced-motion: reduce) { main.arrive { animation: none; } }
 @media (max-width: 860px) { .s-route figcaption { display: none; } .slide .fries-wrap { max-height: 38vh; } .slide { padding-bottom: 110px; } }
-html[data-story-tone="lilac"] .hdr:not(.is-solid) .brand, html[data-story-tone="lilac"] .hdr:not(.is-solid) .nav a, html[data-story-tone="lilac"] .hdr:not(.is-solid) .menu-btn { color: #0b0a10; }
-html[data-story-tone="lilac"] .hdr:not(.is-solid) .wordmark .dot { color: var(--violet-deep); }
-html[data-story-tone="lilac"] .hdr:not(.is-solid) .pill { border-color: rgba(11, 10, 16, 0.4); }
-html[data-story-tone="lilac"] .hdr:not(.is-solid) .bars, html[data-story-tone="lilac"] .hdr:not(.is-solid) .bars::before, html[data-story-tone="lilac"] .hdr:not(.is-solid) .bars::after { background: #0b0a10; }
+html[data-story-tone="lilac"]:not(.menu-open) .hdr:not(.is-solid) .brand, html[data-story-tone="lilac"]:not(.menu-open) .hdr:not(.is-solid) .nav a, html[data-story-tone="lilac"]:not(.menu-open) .hdr:not(.is-solid) .menu-btn { color: #0b0a10; }
+html[data-story-tone="lilac"]:not(.menu-open) .hdr:not(.is-solid) .wordmark .dot { color: var(--violet-deep); }
+html[data-story-tone="lilac"]:not(.menu-open) .hdr:not(.is-solid) .pill { border-color: rgba(11, 10, 16, 0.4); }
 .story[data-tone="violet"] .mono, .story[data-tone="violet"] .story-count { color: #fff; }
 .story[data-tone="violet"] .story-nav { border-color: rgba(255, 255, 255, 0.6); color: #fff; }
 .t-violet .sb, .t-violet .s-actions .arrow-link, .t-violet .s-actions button { color: #fff; }
@@ -654,13 +647,11 @@ html:has(.story), html:has(.story) body { height: 100%; overflow: hidden; oversc
 .about-pillars { margin-top: clamp(2rem, 5vw, 4rem); }
 .wrapped-door { padding: 0 var(--pad) clamp(4rem, 8vw, 6rem); }
 .wrapped-door p { margin: 0; font-size: 0.95rem; }
-html[data-story-tone="violet"] .hdr:not(.is-solid) .nav a, html[data-story-tone="violet"] .hdr:not(.is-solid) .menu-btn { color: #fff; }
-html[data-story-tone="violet"] .hdr:not(.is-solid) .nav a .n { color: #fff; }
-html[data-story-tone="violet"] .hdr:not(.is-solid) .wordmark .dot { color: #0b0a10; }
+html[data-story-tone="violet"]:not(.menu-open) .hdr:not(.is-solid) .nav a, html[data-story-tone="violet"]:not(.menu-open) .hdr:not(.is-solid) .menu-btn { color: #fff; }
+html[data-story-tone="violet"]:not(.menu-open) .hdr:not(.is-solid) .nav a .n { color: #fff; }
+html[data-story-tone="violet"]:not(.menu-open) .hdr:not(.is-solid) .wordmark .dot { color: #0b0a10; }
 /* first visit: the sheet is already up when the page paints */
 html.pt-boot .pt { visibility: visible; transform: none; transition: none; }
-html.pt-boot .pt-t > * { transform: none; transition: none; }
-.pt.in.out .pt-t > * { transform: none; }
 html.pt-boot .pt { animation: pt-failsafe 0s linear 4s forwards; }
 @keyframes pt-failsafe { to { visibility: hidden; } }
 /* wrapped: numbers slide */
@@ -705,3 +696,153 @@ html.pt-boot .pt { animation: pt-failsafe 0s linear 4s forwards; }
 .ways { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .way-cta { font-size: 0.95rem; }
 .way-mail { overflow-wrap: anywhere; }
+
+/* ---------- Mobile pass (Dec 2026) ---------- */
+.recon-tall { display: none; }
+@media (max-width: 760px) {
+  .gallery .frame.diagram svg { min-width: 0; }
+  .recon-wide { display: none; }
+  .recon-tall { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto; }
+
+  /* Rows: number sits above the title, so title and summary get the full width */
+  .row a, .rows.compact .row a { grid-template-columns: minmax(0, 1fr) 1.2rem; gap: 0.45rem 1rem; padding: 1.3rem 0; }
+  .row a:hover { padding-left: 0; }
+  .row .i { grid-column: 1; grid-row: 1; }
+  .row .ti { grid-column: 1; grid-row: 2; font-size: 1.7rem; }
+  .row .su { grid-column: 1 / -1; grid-row: 3; }
+  .row .ar { grid-column: 2; grid-row: 1 / 3; align-self: start; }
+
+  /* Archive: year above the title, description full width */
+  .arch li a, .arch li .off { grid-template-columns: minmax(0, 1fr) auto; gap: 0.35rem 1rem; }
+  .arch li a > :first-child, .arch li .off > :first-child { grid-column: 1; grid-row: 1; font-size: 0.72rem; }
+  .arch .t { grid-column: 1; grid-row: 2; font-size: 1.35rem; }
+  .arch .n, .arch li .off .n { grid-column: 1 / -1; grid-row: 3; }
+  .arch li a > :last-child, .arch li .off > :last-child { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+}
+/* Keyboard hints mean nothing on a phone */
+@media (hover: none) { .kbd-hint { display: none; } }
+
+/* Wrapped on phones: keep everything clear of the bottom controls */
+@media (max-width: 760px) {
+  .k-run .s-route { display: none; }
+  /* Fries: place and overall score only, so all seven rows fit */
+  .slide .fries { min-width: 0; }
+  .slide .fries thead th:not(.pl):not(.sc), .slide .fries tbody td:not(.sc) { display: none; }
+  .slide .fries-wrap { max-height: none; }
+  .slide .fries th, .slide .fries td { padding: 0.5rem 0.7rem; }
+  .slide .fries .sc strong { font-size: 1.1rem; }
+  /* Music cards: smaller stack */
+  .k-music .wrapped { width: min(100%, calc(36svh * 9 / 16)); }
+  /* Lists: tighter, so eight lessons fit above the controls */
+  .k-list .s-list { margin-top: 1rem; }
+  .k-list .s-list li { padding: 0.55rem 0; font-size: 0.95rem; line-height: 1.35; grid-template-columns: 2rem minmax(0, 1fr); }
+  .k-list .st { font-size: 1.9rem; }
+}
+
+/* Wrapped on short phones (iPhone SE, or any phone with Safari's bars showing):
+   shrink type and media so every slide fits above the controls without scrolling */
+@media (max-width: 760px) and (max-height: 760px) {
+  .slide { padding-top: 126px; padding-bottom: 92px; }
+  .slide .st { font-size: 1.75rem; }
+  .slide .sb { font-size: 0.95rem; line-height: 1.45; margin-top: 0.8rem; }
+  .k-football .slide-in, .k-run .slide-in, .k-fries .slide-in, .k-music .slide-in:has(.wrapped) { gap: 1rem; }
+  .k-football .s-photo { width: min(48%, calc((100svh - 450px) * 0.8)); }
+  .k-music .wrapped { width: min(100%, calc((100svh - 420px) * 9 / 16)); }
+  .slide .run-stats { margin-top: 1rem; gap: 0.6rem; }
+  .slide .run-stats dt { font-size: 0.62rem; }
+  .slide .run-stats dd { font-size: 1.3rem; }
+  .slide .fries th, .slide .fries td { padding: 0.28rem 0.7rem; font-size: 0.88rem; }
+  .slide .fries .sc strong { font-size: 1rem; }
+  .k-list .st { font-size: 1.55rem; }
+  .k-list .s-list { margin-top: 0.7rem; }
+  .k-list .s-list li { padding: 0.38rem 0; font-size: 0.86rem; line-height: 1.3; }
+}
+
+/* Footer links on touch screens: a taller tap area, same look */
+@media (hover: none) {
+  .ftr ul a { display: inline-block; min-width: 44px; padding: 0.3rem 0; }
+  .ftr li { margin-bottom: 0.1rem; }
+}
+
+/* ---------- Loader title (Dec 2026) ----------
+   Each word sits in its own mask and slides up into place, one after another,
+   then slides up and out as the sheet lifts. The brand dot rides on the last word. */
+.pt-t { display: block; font-family: var(--serif); font-size: clamp(2.6rem, 7vw, 6.5rem); line-height: 1.04; color: #fff; text-align: center; max-width: 16ch; padding: 0 var(--pad); }
+.pt-t .w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0.06em 0 0.14em; margin: -0.06em 0.24em -0.14em 0; }
+.pt-t .w:last-child { margin-right: 0; }
+.pt-t .w > span { display: inline-block; transform: translateY(115%); }
+.pt-t i { font-style: normal; color: #07060a; }
+.pt.in .pt-t .w > span { transform: none; transition: transform 0.65s var(--ease) calc(0.28s + var(--i, 0) * 60ms); }
+.pt.boot.in .pt-t .w > span { transition-duration: 0.55s; transition-delay: calc(0.05s + var(--i, 0) * 50ms); }
+.pt.out .pt-t .w > span { transform: translateY(-115%); transition: transform 0.42s cubic-bezier(0.7, 0, 0.3, 1) calc(var(--i, 0) * 30ms); }
+.pt.boot.out .pt-t .w > span { transition-duration: 0.42s; transition-delay: calc(var(--i, 0) * 30ms); }
+@media (max-width: 760px) {
+  .pt-t { font-size: clamp(2.2rem, 10vw, 3rem); max-width: 13ch; }
+}
+
+/* ---------- Case study header (Dec 2026) ----------
+   A small pill back to the discipline page; the role moved into the facts list */
+.cs-back { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.88rem; line-height: 1; color: #cfcad9; padding: 0.55rem 0.95rem 0.55rem 0.8rem; border: 1px solid var(--line-2); border-radius: 999px; transition: border-color 0.3s, color 0.3s; }
+.cs-back .n { font-family: var(--mono); font-size: 0.72rem; color: var(--violet-2); }
+.cs-back:hover { border-color: var(--violet-2); color: var(--text); }
+.page-head .cs-back { margin-bottom: 1.6rem; }
+
+/* ---------- Header fixes (Dec 2026) ----------
+   Safari leaves stale pixels where a glyph's ink sits outside its box (the foot of the J)
+   when the colour changes. Padding pulled back with negative margin keeps the ink inside. */
+.hdr .wordmark { padding: 0.12em 0.14em 0.24em; margin: -0.12em -0.14em -0.24em; }
+.overlay .ov-extra a, .overlay .meta span { display: inline-block; padding: 0.12em 0.16em; margin: -0.12em -0.16em; }
+
+/* ---------- Phone spacing (Dec 2026) ---------- */
+@media (max-width: 760px) {
+  .section { padding-top: 4rem; }   /* was 6rem on phones: too much air between sections */
+}
+/* Touch screens have no real hover, so a tapped row kept its highlight with the text
+   flush against its edge. Skip the hover look there; the tap goes straight to the page. */
+@media (hover: none) {
+  .row a::before { display: none; }
+  .row a:hover { padding-left: 0; }
+}
+
+/* ---------- No doubled dividers (Dec 2026) ----------
+   A list or table closes with its own line, and the next section opens with one.
+   Wherever both meet with only empty space between, keep one line. */
+/* lists inside a section: the section's top line already separates them */
+.cs-sec .f-list { border-top: 0; }
+.cs-sec .f-list li:first-child { padding-top: 0; }
+.cs-sec .f-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+/* case studies with no pictures: the facts table's last line is the divider */
+.facts + div > .cs-sec:first-child { border-top: 0; padding-top: 0; }
+/* home: the case-study list's last line already sits above "What I do" */
+div:has(> .rows:last-child) + .caps { border-top: 0; }
+/* lists that end the page: the footer's top line closes them */
+.arch li:last-child a, .arch li:last-child .off { border-bottom: 0; }
+.idx-col li:last-child { border-bottom: 0; }
+
+/* Phones: once you've scrolled, the header gets a solid backing so "Josh." never sits on text */
+@media (max-width: 760px) {
+  .hdr.is-solid { background: rgba(7, 6, 10, 0.94); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+}
+
+/* ---------- Phone type scale (Dec 2026) ----------
+   Desktop stays as is. On phones: reading text is 110% of Wrapped's slide text
+   (15.2px -> 16.7px), the footer is a touch smaller, Wrapped keeps its own sizes. */
+@media (max-width: 760px) {
+  /* Most of the site */
+  body { font-size: 1.045rem; }                                   /* 16.7px */
+  .body-lg, .hero .intro, .rhythm .what { font-size: 1.045rem; }  /* 16.7px */
+  .lead { font-size: 1.15rem; }                                   /* 18.4px */
+  .idx-col li a, .idx-col li span { font-size: 1.045rem; }
+
+  /* Footer */
+  .ftr { font-size: 0.814rem; }                                   /* 13px */
+  .ftr .email-line { font-size: 1.078rem; }                       /* 17.2px */
+  .ftr h2 { font-size: 0.726rem; }                                /* 11.6px */
+  .ftr .mono { font-size: 0.748rem; }                             /* 12px */
+
+  /* Dates under compact project rows: same size as the other mono labels */
+  .row .su.mono { font-size: 0.78rem; }
+
+  /* Wrapped keeps its own sizes */
+  .story { font-size: 1.0625rem; }
+}
