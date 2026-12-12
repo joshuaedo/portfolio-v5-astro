@@ -40,7 +40,8 @@ export function projects(discipline?: Discipline): Project[] {
   return all
     .filter((p) => !p.archived)
     .filter((p) => !discipline || p.discipline === discipline)
-    .sort((a, b) => rank(a.discipline) - rank(b.discipline) || a.order - b.order);
+    // featured work always lists before the rest, then by order, so every list and the Previous/Next links agree
+    .sort((a, b) => rank(a.discipline) - rank(b.discipline) || Number(b.featured) - Number(a.featured) || a.order - b.order);
 }
 
 export function asset(value: string | null | undefined, base = '/resume/') {
