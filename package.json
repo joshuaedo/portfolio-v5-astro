@@ -10,7 +10,9 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "edit": "PUBLIC_KEYSTATIC_MODE=local astro dev"
+    "edit": "PUBLIC_KEYSTATIC_MODE=local astro dev",
+    "dev:phone": "astro dev --host",
+    "edit:phone": "PUBLIC_KEYSTATIC_MODE=local astro dev --host"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
