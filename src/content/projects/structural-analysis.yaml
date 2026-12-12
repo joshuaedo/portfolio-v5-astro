@@ -8,8 +8,6 @@ dates: 400–500 level
 involvement: Coursework (individual)
 summary: Classical methods built in spreadsheets, then checked against exact solutions.
 facts:
-- label: Methods
-  value: Moment distribution, slope-deflection, residual moment factors, stiffness method
 - label: Check
   value: Every support moment within 0.01 kN·m on two seven-span sheets
 context:
@@ -20,7 +18,7 @@ role:
 - Set up the direct stiffness method for trusses.
 process: []
 outcomes:
-- On two seven-span sheets, every maximum support moment matches an exact stiffness solution to 0.01 kN·m, and total reactions equal total load.
+- Total reactions equal total load on both seven-span sheets.
 - A four-span example balances. I found a small fixed-end error (1.2 kN·m) on a re-check and fixed it.
 observed: []
 media:
@@ -28,8 +26,7 @@ media:
   alt: Seven-span beam with maximum support moments
   caption: 'CVE 524: maximum support moments under pattern loading.'
   wide: true
-stack:
-- Spreadsheets
+stack: []
 links: []
 cover: ''
 note: ''

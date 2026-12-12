@@ -49,9 +49,11 @@ const tail = words.slice(-1).join(' ');
         <p class="mono" style="margin-bottom:1.2rem">Case studies</p>
         <WorkRows items={finWork} />
       </div>
-      <div class="caps three" style="margin-top:clamp(3rem,6vw,5rem)">
-        {fin.capabilities.slice(0, 6).map((c: any) => <div class="cap" data-reveal><h3>{c.heading}</h3><p>{c.body}</p></div>)}
-      </div>
+      {fin.capabilities?.length > 0 && (
+        <div class="caps three" style="margin-top:clamp(3rem,6vw,5rem)">
+          {fin.capabilities.slice(0, 6).map((c: any) => <div class="cap" data-reveal><h3>{c.heading}</h3><p>{c.body}</p></div>)}
+        </div>
+      )}
     </div>
   </section>
 

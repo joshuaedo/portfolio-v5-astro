@@ -4,11 +4,7 @@ lead: Front-end work, mostly for things people use every day.
 intro:
 - I started building websites in 2022. These days I mostly work in React, Next.js and TypeScript.
 stats: []
-capabilities:
-- heading: Front end
-  body: React, Next.js, TypeScript, Tailwind CSS, React Query, Zustand and Redux.
-- heading: Data and back end
-  body: Prisma, PostgreSQL, Redis, Firebase, GraphQL and NextAuth, mostly to support the interfaces I build.
+capabilities: []
 experience:
 - role: Front-End Web Developer
   org: Cakkie Foods Ltd.
@@ -29,23 +25,5 @@ experience:
   summary: Remote.
   points:
   - Worked with the back-end team on the Zuri Dashboard, wiring up and testing API integrations, and reviewed other interns' code.
-skills:
-- JavaScript
-- TypeScript
-- React
-- Next.js
-- Astro
-- Tailwind CSS
-- React Query
-- Redux
-- Zustand
-- Prisma
-- PostgreSQL
-- Redis
-- Firebase
-- GraphQL
-- NextAuth
-- Git
-- GitHub
-- SEO
+skills: []
 seoDescription: 'Joshua Edo''s front-end work: Shop Josh, Z, the Cakkie admin app and the Knowledge Fountain School website.'

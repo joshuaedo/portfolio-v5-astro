@@ -8,10 +8,6 @@ dates: 2025 – 2026
 involvement: Founder & Operations Lead
 summary: Paying out correctly, holding margins when the exchange rate moved, and staying open when the main tool went down.
 facts:
-- label: Before every payout
-  value: A settlement report
-- label: For the client
-  value: Daily management reports
 - label: Outage recovery
   value: About an hour
 context:
@@ -20,13 +16,12 @@ role:
 - Wrote a settlement report before every payout, and daily management reports for the client.
 - Sent working capital to partners every day and recovered money from failed orders.
 - Held margins through sharp exchange-rate swings by renegotiating partner terms and adjusting payouts, and advised the client on pricing.
-- Moved data collection from Notion to Google Sheets within about an hour when Notion went down for three days.
-- Answered bank compliance queries with transaction records, which helped get frozen partner accounts back.
+- Moved data collection from Notion to Google Sheets when Notion went down for three days.
+- Answered bank compliance queries with transaction records.
 process: []
 outcomes:
 - Nobody was paid on a balance I hadn't checked.
-- We kept operating through a three-day outage of our main system.
-- Frozen partner accounts were restored using the daily records.
+- Frozen partner accounts were restored.
 observed: []
 media: []
 stack:

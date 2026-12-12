@@ -8,12 +8,8 @@ dates: May 2023 – Oct 2023
 involvement: 'Internship (SIWES): site and lab'
 summary: 24 weeks on a new airport terminal, in its site lab, and on building maintenance. In 2026 I flew out of it.
 facts:
-- label: Duration
-  value: 24 weeks
 - label: Department
   value: Maintenance and Engineering
-- label: On the terminal
-  value: 15 weeks
 - label: Record
   value: A weekly SIWES logbook and report
 context:
@@ -24,12 +20,8 @@ role:
 - Helped with aggregate impact, crushing and abrasion value tests.
 - Followed the sewage pit excavation, formwork, reinforcement, 1:2:3 concrete casting and curing, expansion joints, gypsum and acoustic ceilings, and epoxy coatings.
 - 'On the maintenance rotation: HVAC servicing, power synchronisation, electrical and lighting repairs, water transfer and runway lighting.'
-process:
-- Checking finished elements against the drawings.
-- Concrete quality control with cube strength and slump.
-- Aggregate and soil checks in the site lab.
+process: []
 outcomes:
-- 24 weeks across construction, lab testing and maintenance.
 - Final report presented to my supervisor in week 24.
 observed:
 - Columns, beams and slabs, roofing and drainage going up.
@@ -48,11 +40,7 @@ media:
   alt: Bar showing how the 24 weeks were split
   caption: Where the 24 weeks went, from my logbook.
   wide: true
-stack:
-- Engineering drawings
-- Compression testing
-- Slump cone
-- Sieve analysis
+stack: []
 links: []
 cover: ''
 note: ''

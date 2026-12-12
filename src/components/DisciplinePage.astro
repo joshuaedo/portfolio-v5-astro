@@ -49,12 +49,14 @@ const big = k === 'finance';
     </section>
   )}
 
-  <section class="section wrap" aria-labelledby="caps">
-    <p class="mono" id="caps" style="margin-bottom:1.2rem">What I do</p>
-    <div class:list={['caps', { three: d.capabilities.length > 4 }]}>
-      {d.capabilities.map((c: any) => <div class="cap" data-reveal><h3>{c.heading}</h3><p>{c.body}</p></div>)}
-    </div>
-  </section>
+  {d.capabilities?.length > 0 && (
+    <section class="section wrap" aria-labelledby="caps">
+      <p class="mono" id="caps" style="margin-bottom:1.2rem">What I do</p>
+      <div class:list={['caps', { three: d.capabilities.length > 4 }]}>
+        {d.capabilities.map((c: any) => <div class="cap" data-reveal><h3>{c.heading}</h3><p>{c.body}</p></div>)}
+      </div>
+    </section>
+  )}
 
   <section class="section wrap" aria-labelledby="exp">
     <p class="mono" id="exp" style="margin-bottom:1.2rem">Experience</p>
@@ -65,15 +67,20 @@ const big = k === 'finance';
           <h2 class="r">{e.role}</h2>
           <p class="o">{e.org}</p>
           {e.summary && <p class="muted">{e.summary}</p>}
-          <ul>{e.points.map((pt: string) => <li>{pt}</li>)}</ul>
+          {e.points?.length > 0 && <ul>{e.points.map((pt: string) => <li>{pt}</li>)}</ul>}
         </div>
       </article>
     ))}
   </section>
 
-  <section class="section wrap" aria-labelledby="skills">
-    <p class="mono" id="skills" style="margin-bottom:1.2rem">Skills and tools</p>
-    <ul class="chips" data-reveal>{d.skills.map((x: string) => <li>{x}</li>)}</ul>
+  {d.skills?.length > 0 && (
+    <section class="section wrap" aria-labelledby="skills">
+      <p class="mono" id="skills" style="margin-bottom:1.2rem">Skills and tools</p>
+      <ul class="chips" data-reveal>{d.skills.map((x: string) => <li>{x}</li>)}</ul>
+    </section>
+  )}
+
+  <section class="wrap">
     <div class="pager" style="grid-template-columns:1fr">
       <a href={next.href}><span class="mono">Next · {next.number}</span><div class="t">{next.title} <Arrow class="icon-sm" /></div></a>
     </div>

@@ -1,27 +1,13 @@
 kicker: About
 headline: About me
 intro:
-- 'I''m Joshua Edo, though most people call me Josh. For the last two years most of my work has been in finance and operations: I ran Chappler, settled with hundreds of partners a day, and built the records that kept it all accountable.'
-- I studied civil engineering at the University of Uyo. I interned on the new terminal at Victor Attah International Airport, then inspected two school buildings as a part-time site inspector.
-- I started building websites in 2022, through The App Brewery, Scrimba and Start Innovation Hub, and I still build when a project needs it. This site is one of those.
-- I finished national service in November 2026, after two teaching postings in Rivers State.
-- Outside work, I run. My best mile is 6:50, so yes, sub-7, and I ran my first half marathon this November.
-pillars:
-- title: Finance & Operations
-  href: /finance-operations
-  line: Daily reconciliation, partner settlements and the checks around them, for up to 2,000 transactions a day.
-- title: Civil Engineering
-  href: /civil-engineering
-  line: Site inspection, materials testing and structural analysis, from an airport terminal to a school lab.
-- title: Technology
-  href: /technology
-  line: React, Next.js and TypeScript. Shop Josh, Z, the Cakkie admin app and this site.
+- Where I studied, how I trained, and the tools I work with.
 education:
 - title: B.Eng. Civil Engineering
   org: University of Uyo
   dates: Aug 2018 – Feb 2025
   points:
-  - Final-year research on cement stabilisation of lateritic soil, supervised by Dr. Essien Udo. Soaked CBR rose from 8.29% to 36.07% between 0 and 10% cement, moving the soil from subgrade class S4 to S6.
+  - Final-year research on cement stabilisation of lateritic soil, supervised by Dr. Essien Udo.
   - 'Intersection study for Civil Engineering Drawing and Elements of Architecture: an individual report on a junction carrying about 3,600 vehicles and 2,500 pedestrians an hour, plus a group project graded A+.'
   - 'Strongest areas: engineering mathematics, structural analysis in spreadsheets, quantity calculations and Bills of Quantities, and technical reports.'
 training:

@@ -14,26 +14,19 @@ facts:
   value: Within 0.5% of the day's value
 - label: Partners
   value: 400+, through six managers
-- label: Tools
-  value: Notion, Excel, Google Sheets
 context:
 - Chappler worked for a single client. Each morning, working capital went out to partners. Through the day, orders came back done or failed, refunds came due, and expenses kept running. With six managers and more than 400 partners in the chain, a small gap on Monday could be a big one by Friday.
 - So the rule was that by the end of each day, every naira that went out had to be accounted for.
 role:
 - 'Set up the records: one entry per partner, per day, in one place.'
 - Built the data-collection forms, partner database, payment records and reconciliation templates.
-- Reconciled money out, orders fulfilled, refunds, outstanding balances and expenses every day.
-- Traced every shortfall to the manager and the step where it happened, then added a check so it couldn't happen that way again.
-- Wrote a settlement report before every payout.
+- Traced every shortfall to the manager and the step where it happened.
 process:
 - Managers sent in their partners' daily records through Notion forms.
 - Excel and Google Sheets templates matched money out against orders fulfilled, then accounted for refunds, balances and expenses.
-- If the variance was over 0.5%, the payout waited until I knew why.
-- Every payout had a settlement report behind it, and every shortfall ended with a new check.
+- If the variance went over the limit, the payout waited until I knew why.
 outcomes:
-- Daily variance stayed within 0.5% of the day's transaction value.
-- Shortfalls were traced manager by manager, and the checks stopped them coming back.
-- The daily records were later what answered the banks' compliance questions.
+- Each shortfall ended with a new check, so the same gap didn't come back.
 observed: []
 media:
 - src: diagram:reconciliation

@@ -14,8 +14,6 @@ facts:
   value: A+
 - label: Group
   value: 12 people; Emem Williamson presented
-- label: My part
-  value: Counts, site survey, speaking script, slide design, report editing
 context:
 - The study looked at the junction where Oron Road meets Nsikak Eduok Avenue and Edet Akpan Avenue. Everyone wrote an individual report, and Group 1 also produced layout drawings and a presentation.
 role:
@@ -25,7 +23,6 @@ role:
 - Designed the 30-slide presentation and edited the group report.
 process: []
 outcomes:
-- Graded A+.
 - The supervisor said the slides were the best he'd seen in his years at the university.
 observed: []
 media:
@@ -48,7 +45,6 @@ media:
 stack:
 - Spreadsheets
 - Google Earth
-- Slide design
 links: []
 cover: ''
 note: ''

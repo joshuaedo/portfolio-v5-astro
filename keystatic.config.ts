@@ -163,6 +163,8 @@ export default config({
           stats: statList('Running figures (the first three show)'),
         }, { label: 'Running' }),
         fries: fields.object({
+          seriesName: fields.text({ label: 'Series name', description: 'Not shown on the site yet' }),
+          seriesUrl: fields.url({ label: 'Series link', description: 'Not shown on the site yet' }),
           places: fields.array(fields.object({
             place: fields.text({ label: 'Place' }),
             taste: fields.number({ label: 'Taste', step: 0.1 }),
@@ -196,9 +198,6 @@ export default config({
         kicker: fields.text({ label: 'Small line above the headline' }),
         headline: fields.text({ label: 'Headline' }),
         intro: paragraphs('Introduction'),
-        pillars: fields.array(fields.object({
-          title: fields.text({ label: 'Title' }), href: fields.text({ label: 'Link' }), line: fields.text({ label: 'One line', multiline: true }),
-        }), { label: 'The three disciplines', itemLabel: (p) => p.fields.title.value }),
         education: fields.array(fields.object({
           title: fields.text({ label: 'Qualification' }), org: fields.text({ label: 'School' }), dates: fields.text({ label: 'Dates' }),
           points: fields.array(fields.text({ label: 'Point', multiline: true }), { label: 'Details', itemLabel: (p) => p.value.slice(0, 60) }),

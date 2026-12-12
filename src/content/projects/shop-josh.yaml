@@ -8,10 +8,6 @@ dates: Apr 2024 – Oct 2024
 involvement: Designed and built
 summary: A store you walk into. The home page is a 3D bedroom, and the clothes, shoes and gadgets lying around it are the catalogue.
 facts:
-- label: Storefront
-  value: Isometric 3D room with clickable hotspots
-- label: Behind it
-  value: Ecommerce Engine, my own store CMS
 - label: Catalogue
   value: Topwear, Tabi ankle boots, tech, books, skincare
 context:

@@ -4,10 +4,6 @@ items:
   year: '2024'
   note: The last version of this site, built with Vite and React.
   url: https://v4.joshuaedo.com
-- title: Sandra Okpara's Blog
-  year: '2023'
-  note: A personal blog on a headless CMS, built for a client. Offline for now.
-  url: ''
 - title: Zuri Portfolio (HNGx)
   year: '2023'
   note: Team build during the HNG Internship. I worked on the API integrations and reviewed code.

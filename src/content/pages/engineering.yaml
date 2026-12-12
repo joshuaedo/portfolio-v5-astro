@@ -4,10 +4,6 @@ lead: Site inspection, materials testing, and the maths behind both.
 intro:
 - 'I studied civil engineering at the University of Uyo and graduated in 2025. I''ve spent about 14 months on real sites: 24 weeks at Victor Attah International Airport, mostly on the new terminal and in its lab, then part-time inspection of two buildings at Knowledge Fountain School.'
 stats:
-- value: '14'
-  label: months on site
-- value: '24'
-  label: weeks on an airport terminal and its lab
 - value: 4.4×
   label: stronger soil with 10% cement (soaked CBR)
 - value: A+
@@ -33,22 +29,10 @@ experience:
 - role: Civil Engineering Intern (SIWES)
   org: Ibom Airport Development Company Ltd.
   dates: May 2023 – Oct 2023
-  summary: 24 weeks on the new international terminal at Victor Attah International Airport, in its site lab, and on building maintenance.
+  summary: The new international terminal at Victor Attah International Airport, its site lab, and building maintenance.
   points:
   - Checked finished work against the engineering drawings, recorded measurements and photos, wrote progress reports and sat in on site meetings.
   - Ran concrete, aggregate and soil tests in the site lab.
   - Followed formwork, reinforcement, concreting and finishes, and saw columns, beams, slabs, roofing and drainage go up.
-skills:
-- Site inspection
-- Construction sequencing
-- Concrete and aggregate testing
-- Soil testing
-- Soaked CBR
-- Drawing interpretation
-- AutoCAD (2D)
-- Quantity calculations
-- Material estimation
-- Structural analysis
-- Traffic data analysis
-- Technical reporting
+skills: []
 seoDescription: 'Joshua Edo''s civil engineering work: airport terminal internship and site lab, school building inspection, soil stabilisation research and structural analysis.'

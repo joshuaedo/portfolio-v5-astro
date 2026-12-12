@@ -1,6 +1,6 @@
 title: Knowledge Fountain School Website
 discipline: technology
-order: 4
+order: 5
 featured: true
 archived: false
 org: Knowledge Fountain School
@@ -17,8 +17,8 @@ facts:
 context:
 - This is the same school where I later inspected two buildings. The site had to feel warm to parents and serious to donors.
 role:
-- 'Designed and built the whole site: the preloader, glass navigation, sound toggle, reel, values, the Triple A programme, tours and donations.'
-- Set it up for search. It reached the top three results for its main keywords.
+- Designed and built the whole site.
+- Set it up for search.
 process: []
 outcomes: []
 observed: []

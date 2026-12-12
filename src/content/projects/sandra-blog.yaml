@@ -1,27 +1,43 @@
 title: Sandra Okpara's Blog
 discipline: technology
-order: 5
+order: 4
 featured: false
-archived: true
+archived: false
 org: Client project
-dates: '2023'
-involvement: Built
-summary: A personal blog on a headless CMS.
-facts: []
-context: []
-role: []
+dates: Nov 2023 – Mar 2024 · revisited Dec 2026
+involvement: Designed and built
+summary: A writer's blog with a headless CMS, Google sign-in comments and a newsletter. Rebuilt for speed two years on.
+facts:
+- label: For
+  value: A writer and creator, and her readers
+context:
+- Sandra writes across travel, history, fashion and art, and wanted one home for all of it that felt like her, not a template.
+- She needed to publish without touching code, and readers needed a way to respond. Two years after launch, the site had stopped updating and its pictures had broken, so I went back in.
+role:
+- 'Designed and built the site: the home page with a hero video and rotating links, the blog with a featured carousel, category pages and the post layout.'
+- Connected it to Hygraph, so posts, categories and cover images are written and published from an editor.
+- Built comments with Google sign-in, so readers can post, edit and delete their own responses.
+- Added a newsletter sign-up that appears while people read.
+- In December 2026, fixed the images after Hygraph moved its asset hosting, brought the stack up to date so deploys work again, and switched every page to pre-built HTML that refreshes every 5 minutes.
 process: []
-outcomes: []
+outcomes:
+- Pages now load from the CDN instead of being rebuilt for every visit, which made them faster and cut what bots cost.
+- Posts with missing or broken content can no longer stop the site from deploying.
+- Pictures show again, and the site builds on current Node versions.
 observed: []
 media: []
 stack:
 - Next.js
-- NextAuth
+- TypeScript
 - Hygraph
-- Sass
+- GraphQL
+- NextAuth
 - Tailwind CSS
+- Framer Motion
+- GSAP
+- Sass
 links:
 - label: Live site
-  url: https://sandraokpara.com
+  url: https://sandraokpara.vercel.app
 cover: ''
 note: ''

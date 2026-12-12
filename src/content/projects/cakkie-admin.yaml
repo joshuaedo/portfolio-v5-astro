@@ -10,10 +10,6 @@ summary: 'Team work: the admin app 200+ people log in to, a Telegram Mini App, a
 facts:
 - label: Users
   value: 200+ with role-based access
-- label: Apps
-  value: Admin web app, Telegram Mini App
-- label: Analytics
-  value: Real-time, across three apps
 context:
 - Cakkie is a marketplace for home bakers. I was on the front end, working with the back-end and product people on the tools the business ran on.
 role:

@@ -10,10 +10,6 @@ summary: 'A Reddit-style network built from the database up: communities, votes,
 facts:
 - label: Communities
   value: z/ spaces anyone can start
-- label: Sign-in
-  value: Google, through NextAuth
-- label: Speed
-  value: Redis caching on the feed
 context:
 - 'Z is where I learned how a social app holds together: who can see what, how a vote changes the feed, and what needs caching so the page stays fast.'
 role:

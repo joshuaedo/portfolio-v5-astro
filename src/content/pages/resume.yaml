@@ -5,10 +5,10 @@ emailTitle: Send me an email
 emailText: Best for a quick question, an intro or anything that doesn't fit the form.
 formTitle: Tell me about a project
 formText: A short form for contracts, freelance work, software builds and collaborations. Takes about three minutes.
-formUrl: ''
+formUrl: https://forms.gle/s95dMj6fv1Yb5MmA6
 formLabel: Start a project enquiry
 resumeTitle: My resume
-resumeText: Hiring for a role? Here's the two-page version. I update it once a year.
+resumeText: Hiring for a role? Here's the two-page version.
 updated: December 2026
 downloads:
 - label: Resume VX

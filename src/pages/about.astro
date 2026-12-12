@@ -1,10 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
-import Arrow from '../components/Arrow.astro';
-import { page, DISCIPLINES } from '../lib/content';
+import { page } from '../lib/content';
 const a = page('about');
 const entries = (list: any[] = []) => list.filter((x) => x && (x.title || x.org));
-const num = (href: string) => DISCIPLINES.find((d) => d.href === href)?.number || '';
 ---
 <Base title="About" description={a.seoDescription}>
   <section class="page-head"><div class="wrap">
@@ -13,18 +11,7 @@ const num = (href: string) => DISCIPLINES.find((d) => d.href === href)?.number |
     <div class="about-intro body-lg">{a.intro.map((t: string, i: number) => <p data-reveal data-delay={i * 0.06} class={i === 0 ? 'lead' : ''}>{t}</p>)}</div>
   </div></section>
 
-  <section class="wrap" aria-label="What I do">
-    <ul class="rows about-pillars">
-      {a.pillars.map((p: any) => (
-        <li class="row" data-reveal><a href={p.href} data-cursor-label="View">
-          <span class="i">{num(p.href)}</span><span class="ti">{p.title}</span><span class="su">{p.line}</span><Arrow class="ar" />
-        </a></li>
-      ))}
-    </ul>
-  </section>
-
-  <section class="section wrap formal" aria-labelledby="formal-title">
-    <h2 id="formal-title" class="h2" data-split>The details</h2>
+  <section class="wrap formal" aria-label="Education, training and skills">
 
     {entries(a.education).length > 0 && (
       <div class="cs-sec" data-reveal><h3 class="f-h">Education</h3><div>
